@@ -1,0 +1,4 @@
+# TravLife - Search Engine Instructions
+
+User-agent: *
+Allow: /

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore your favourite saved Indian holiday packages and plan your next journey with TravLife.">
+
+    <title>My Wishlist | TravLife</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS Animation -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Swiper -->
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet" href="css/wishlist.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="container top-bar-content">
+
+            <div class="top-contact">
+
+                <a href="contact.html" class="company-phone">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>Contact Our Travel Experts</span>
+
+                </a>
+
+                <a href="contact.html" class="company-email">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Send an Enquiry</span>
+
+                </a>
+
+            </div>
+
+            <div class="top-right">
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Explore Incredible India
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header" id="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-compass"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>Trav<span>Life.</span></h2>
+
+                    <small>EXPLORE INCREDIBLE INDIA</small>
+
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu"
+                id="nav-menu"
+                aria-label="Main navigation">
+
+                <a href="index.html"
+                    class="nav-link">Home</a>
+
+                <a href="about.html"
+                    class="nav-link">About Us</a>
+
+                <a href="destinations.html"
+                    class="nav-link">Destinations</a>
+
+                <a href="packages.html"
+                    class="nav-link">Tour Packages</a>
+
+                <a href="gallery.html"
+                    class="nav-link">Gallery</a>
+
+                <a href="contact.html"
+                    class="nav-link">Contact</a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html"
+                    class="wishlist-btn active"
+                    aria-label="My wishlist"
+                    aria-current="page">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    <span id="wishlist-count">0</span>
+
+                </a>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary nav-book-btn">
+
+                    Plan My Trip
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= PAGE HERO ================= -->
+
+        <section class="page-hero wishlist-page-hero">
+
+            <div class="container">
+
+                <h1>My Wishlist.</h1>
+
+                <p>
+                    Your favourite destinations,
+                    saved for your next unforgettable journey.
+                </p>
+
+                <nav class="breadcrumb"
+                    aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                    <span aria-current="page">
+
+                        My Wishlist
+
+                    </span>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= WISHLIST SECTION ================= -->
+
+        <section class="section wishlist-section">
+
+            <div class="container">
+
+                <!-- Wishlist Heading -->
+
+                <div class="wishlist-heading">
+
+                    <div class="wishlist-heading-content">
+
+                        <span class="section-tag">
+
+                            YOUR COLLECTION
+
+                        </span>
+
+                        <h2>Saved Experiences</h2>
+
+                        <p>
+                            Revisit the places you love and
+                            turn your travel dreams into reality.
+                        </p>
+
+                    </div>
+
+                    <div class="wishlist-heading-actions">
+
+                        <a href="packages.html"
+                            class="btn btn-outline">
+
+                            <i class="fa-solid fa-compass"></i>
+
+                            Explore More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Wishlist Toolbar -->
+
+                <div class="wishlist-toolbar">
+
+                    <div class="wishlist-count-box">
+
+                        <div class="wishlist-count-icon">
+
+                            <i class="fa-solid fa-heart"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong id="wishlist-total"
+                                aria-live="polite">
+
+                                0 Saved Packages
+
+                            </strong>
+
+                            <p>
+
+                                Your personal travel collection
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Clear Wishlist Button -->
+
+                    <button type="button"
+                        id="clear-wishlist"
+                        class="clear-wishlist-btn"
+                        hidden
+                        disabled>
+
+                        <i class="fa-regular fa-trash-can"></i>
+
+                        Clear Wishlist
+
+                    </button>
+
+                </div>
+
+
+                <!-- Dynamic Wishlist Packages -->
+
+                <div class="packages-grid wishlist-grid"
+                    id="wishlist-packages"
+                    aria-label="Saved tour packages">
+
+                    <!-- Packages will load using JavaScript -->
+
+                </div>
+
+
+                <noscript>
+
+                    <p>
+                        Please enable JavaScript to view
+                        your saved packages.
+                    </p>
+
+                </noscript>
+
+
+                <!-- Wishlist Information -->
+
+                <div class="wishlist-info">
+
+                    <div class="wishlist-info-icon">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>About Your Wishlist</h3>
+
+                        <p>
+                            Your favourite packages are saved
+                            in this browser. Clearing your browser
+                            data may remove your saved packages.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CUSTOM TRIP CTA ================= -->
+
+        <section class="wishlist-cta-section">
+
+            <div class="container">
+
+                <div class="wishlist-cta">
+
+                    <div class="wishlist-cta-content">
+
+                        <span class="section-tag">
+
+                            MADE JUST FOR YOU
+
+                        </span>
+
+                        <h2>
+                            Can't Find Your
+                            Perfect Getaway?
+                        </h2>
+
+                        <p>
+                            Share your travel preferences and
+                            let our team create a personalized
+                            holiday across India.
+                        </p>
+
+                        <a href="custom-trip.html"
+                            class="btn wishlist-cta-btn">
+
+                            Customize My Trip
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                    <div class="wishlist-cta-decoration"
+                        aria-hidden="true">
+
+                        <i class="fa-regular fa-compass"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <!-- Footer About -->
+
+            <div class="footer-about">
+
+                <a href="index.html"
+                    class="logo footer-logo">
+
+                    <div class="logo-icon">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                    </div>
+
+                    <div class="logo-text">
+
+                        <h2>Trav<span>Life.</span></h2>
+
+                        <small>EXPLORE INCREDIBLE INDIA</small>
+
+                    </div>
+
+                </a>
+
+                <p>
+                    Discover India through thoughtfully
+                    planned journeys and unforgettable
+                    experiences.
+                </p>
+
+                <div class="social-links"
+                    id="footer-social-links">
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="contact.html">Contact Us</a>
+
+                <a href="wishlist.html">My Wishlist</a>
+
+            </div>
+
+
+            <!-- Popular Destinations -->
+
+            <div class="footer-links">
+
+                <h3>Popular Destinations</h3>
+
+                <a href="packages.html?destination=kashmir">
+
+                    Kashmir
+
+                </a>
+
+                <a href="packages.html?destination=himachal">
+
+                    Himachal Pradesh
+
+                </a>
+
+                <a href="packages.html?destination=ladakh">
+
+                    Leh Ladakh
+
+                </a>
+
+                <a href="packages.html?destination=rajasthan">
+
+                    Rajasthan
+
+                </a>
+
+                <a href="packages.html?destination=goa">
+
+                    Goa
+
+                </a>
+
+                <a href="packages.html?destination=kerala">
+
+                    Kerala
+
+                </a>
+
+            </div>
+
+
+            <!-- Footer Contact -->
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span class="company-address">
+
+                        Office details coming soon
+
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="contact.html"
+                        class="company-phone">
+
+                        Contact Our Team
+
+                    </a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="contact.html"
+                        class="company-email">
+
+                        Send an Enquiry
+
+                    </a>
+
+                </div>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary footer-btn">
+
+                    Plan Your Trip
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+
+                    TravLife. All Rights Reserved.
+
+                </p>
+
+                <p>
+
+                    Designed &amp; Developed by
+
+                    <a href="https://github.com/NeerajMakhija32"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Neeraj Makhija
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= FLOATING WHATSAPP ================= -->
+
+    <a href="contact.html"
+        class="floating-whatsapp"
+        id="whatsapp-btn"
+        aria-label="Contact TravLife on WhatsApp"
+        hidden>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+        hidden>
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- ================= TOAST NOTIFICATION ================= -->
+
+    <div class="toast-container"
+        id="toast-container"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script type="module" src="js/script.js"></script>
+
+    <script type="module">
+
+        import { initWishlist } from "./js/wishlist.js";
+
+        initWishlist();
+
+    </script>
+
+</body>
+
+</html>

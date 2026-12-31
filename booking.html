@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Plan your next Indian holiday with TravLife. Request a personalized tour package quote.">
+
+    <title>Booking Enquiry | TravLife</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ========== TOP BAR ========== -->
+
+    <div class="top-bar">
+
+        <div class="container top-bar-content">
+
+            <div class="top-contact">
+
+                <a href="contact.html" class="company-phone">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>Contact Our Travel Experts</span>
+
+                </a>
+
+                <a href="contact.html" class="company-email">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Send an Enquiry</span>
+
+                </a>
+
+            </div>
+
+            <div class="top-right">
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Explore Incredible India
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========== NAVBAR ========== -->
+
+    <header class="header" id="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-compass"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>Trav<span>Life.</span></h2>
+
+                    <small>EXPLORE INCREDIBLE INDIA</small>
+
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu"
+                id="nav-menu"
+                aria-label="Main navigation">
+
+                <a href="index.html" class="nav-link">Home</a>
+
+                <a href="about.html" class="nav-link">About Us</a>
+
+                <a href="destinations.html" class="nav-link">Destinations</a>
+
+                <a href="packages.html" class="nav-link active">Tour Packages</a>
+
+                <a href="gallery.html" class="nav-link">Gallery</a>
+
+                <a href="contact.html" class="nav-link">Contact</a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html"
+                    class="wishlist-btn"
+                    aria-label="View wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span id="wishlist-count">0</span>
+
+                </a>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary nav-book-btn">
+
+                    Plan My Trip
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ========== PAGE HERO ========== -->
+
+        <section class="page-hero booking-hero">
+
+            <div class="container">
+
+                <h1>Plan Your Next Escape.</h1>
+
+                <p>
+                    Tell us your travel plans and request
+                    a personalized quote.
+                </p>
+
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                    <a href="packages.html">Tour Packages</a>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                    <span aria-current="page">
+                        Booking Enquiry
+                    </span>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========== BOOKING SECTION ========== -->
+
+        <section class="section booking-section">
+
+            <div class="container package-details-grid booking-layout">
+
+                <!-- ========== BOOKING FORM ========== -->
+
+                <form class="form-card booking-form"
+                    id="booking-form"
+                    method="post">
+
+                    <div class="booking-form-heading">
+
+                        <span class="section-tag">
+                            YOUR JOURNEY
+                        </span>
+
+                        <h2>Trip &amp; Traveller Details</h2>
+
+                        <p>Fields marked with * are required.</p>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <!-- Package Selection -->
+
+                        <div class="form-group full-width">
+
+                            <label for="booking-package">
+                                Tour Package *
+                            </label>
+
+                            <select id="booking-package"
+                                name="package"
+                                required>
+
+                                <option value="">
+                                    Select a tour package
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Travel Date -->
+
+                        <div class="form-group full-width">
+
+                            <label for="booking-date">
+                                Departure Date *
+                            </label>
+
+                            <input type="date"
+                                id="booking-date"
+                                name="date"
+                                required>
+
+                        </div>
+
+
+                        <!-- Adults -->
+
+                        <div class="form-group">
+
+                            <label for="booking-adults">
+                                Adults *
+                            </label>
+
+                            <input type="number"
+                                id="booking-adults"
+                                name="adults"
+                                value="1"
+                                min="1"
+                                max="20"
+                                step="1"
+                                aria-describedby="booking-fare-note"
+                                required>
+
+                        </div>
+
+
+                        <!-- Children -->
+
+                        <div class="form-group">
+
+                            <label for="booking-children">
+                                Children
+                            </label>
+
+                            <input type="number"
+                                id="booking-children"
+                                name="children"
+                                value="0"
+                                min="0"
+                                max="19"
+                                step="1"
+                                aria-describedby="booking-fare-note"
+                                required>
+
+                        </div>
+
+
+                        <!-- Customer Name -->
+
+                        <div class="form-group full-width">
+
+                            <label for="booking-name">
+                                Full Name *
+                            </label>
+
+                            <input type="text"
+                                id="booking-name"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                maxlength="100"
+                                required>
+
+                        </div>
+
+
+                        <!-- Email Address -->
+
+                        <div class="form-group">
+
+                            <label for="booking-email">
+                                Email Address *
+                            </label>
+
+                            <input type="email"
+                                id="booking-email"
+                                name="email"
+                                placeholder="you@example.com"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+
+                        <!-- Mobile Number -->
+
+                        <div class="form-group">
+
+                            <label for="booking-phone">
+                                Mobile Number *
+                            </label>
+
+                            <input type="tel"
+                                id="booking-phone"
+                                name="phone"
+                                placeholder="Enter mobile number"
+                                autocomplete="tel"
+                                maxlength="16"
+                                required>
+
+                        </div>
+
+
+                        <!-- Departure City -->
+
+                        <div class="form-group full-width">
+
+                            <label for="booking-city">
+                                Departure City
+                            </label>
+
+                            <input type="text"
+                                id="booking-city"
+                                name="city"
+                                placeholder="e.g. Jaipur"
+                                maxlength="100">
+
+                        </div>
+
+
+                        <!-- Special Requirements -->
+
+                        <div class="form-group full-width">
+
+                            <label for="booking-message">
+                                Special Requirements
+                            </label>
+
+                            <textarea id="booking-message"
+                                name="message"
+                                placeholder="Tell us about your travel preferences..."
+                                maxlength="500"></textarea>
+
+                        </div>
+
+
+                        <!-- Customer Consent -->
+
+                        <div class="form-group full-width">
+
+                            <label class="booking-consent">
+
+                                <input type="checkbox"
+                                    id="booking-consent"
+                                    name="consent"
+                                    required>
+
+                                I agree to share these details with
+                                TravLife for this enquiry.
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- Submit Button -->
+
+                        <div class="form-group full-width">
+
+                            <button type="submit"
+                                id="booking-submit"
+                                class="btn btn-primary"
+                                disabled>
+
+                                <i class="fa-brands fa-whatsapp"></i>
+
+                                Continue to WhatsApp
+
+                            </button>
+
+                            <p id="booking-status"
+                                role="status"
+                                aria-live="polite">
+
+                                Enquiry submission is not available yet.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+
+                <!-- ========== BOOKING SIDEBAR ========== -->
+
+                <aside class="booking-sidebar">
+
+                    <div class="form-card booking-summary" id="booking-summary">
+
+                        <span class="section-tag">YOUR TRIP</span>
+
+                        <h2>Booking Summary</h2>
+
+
+                        <!-- Selected Package -->
+
+                        <div id="booking-package-preview">
+
+                            <p>
+                                Select a tour package to view its details.
+                            </p>
+
+                        </div>
+
+
+                        <!-- Adult Price -->
+
+                        <div class="booking-price-row">
+
+                            <span>Adult fare per person</span>
+
+                            <strong id="booking-price">₹0</strong>
+
+                        </div>
+
+
+                        <!-- Adults Count -->
+
+                        <div class="booking-price-row">
+
+                            <span>Adults</span>
+
+                            <strong id="summary-adults">1</strong>
+
+                        </div>
+
+
+                        <!-- Children Count -->
+
+                        <div class="booking-price-row">
+
+                            <span>Children</span>
+
+                            <strong id="summary-children">0</strong>
+
+                        </div>
+
+
+                        <!-- Total Booking Amount -->
+
+                        <div class="booking-total" aria-live="polite">
+
+                            <span>Estimated Total</span>
+
+                            <strong id="booking-total">₹0</strong>
+
+                        </div>
+
+
+                        <!-- Booking Information -->
+
+                        <p class="booking-note" id="booking-fare-note">
+
+                            Child fare is estimated at 50% of the adult rate.
+
+                            Final fares, availability and any additional
+                            charges will be confirmed by the travel team.
+
+                            This enquiry is not a confirmed reservation.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- ========== CUSTOMER ASSISTANCE ========== -->
+
+                    <div class="form-card booking-help">
+
+                        <div class="booking-help-icon">
+
+                            <i class="fa-solid fa-headset"></i>
+
+                        </div>
+
+                        <h3>Need help planning?</h3>
+
+                        <p>
+                            Speak to our travel team before
+                            making a decision.
+                        </p>
+
+                        <a href="contact.html"
+                            class="btn btn-outline">
+
+                            Contact Our Team
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========== FOOTER ========== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+
+                    <div class="logo-icon">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                    </div>
+
+                    <div class="logo-text">
+
+                        <h2>Trav<span>Life.</span></h2>
+
+                        <small>EXPLORE INCREDIBLE INDIA</small>
+
+                    </div>
+
+                </a>
+
+                <p>
+
+                    Discover India through thoughtfully
+                    planned journeys and unforgettable
+                    experiences.
+
+                </p>
+
+                <div class="social-links"
+                    id="footer-social-links">
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <!-- Popular Destinations -->
+
+            <div class="footer-links">
+
+                <h3>Popular Destinations</h3>
+
+                <a href="packages.html?destination=kashmir">
+                    Kashmir
+                </a>
+
+                <a href="packages.html?destination=himachal">
+                    Himachal Pradesh
+                </a>
+
+                <a href="packages.html?destination=ladakh">
+                    Leh Ladakh
+                </a>
+
+                <a href="packages.html?destination=rajasthan">
+                    Rajasthan
+                </a>
+
+                <a href="packages.html?destination=goa">
+                    Goa
+                </a>
+
+                <a href="packages.html?destination=kerala">
+                    Kerala
+                </a>
+
+            </div>
+
+
+            <!-- Contact Information -->
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span class="company-address">
+                        Office details coming soon
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="contact.html"
+                        class="company-phone">
+
+                        Contact Our Team
+
+                    </a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="contact.html"
+                        class="company-email">
+
+                        Send an Enquiry
+
+                    </a>
+
+                </div>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary footer-btn">
+
+                    Plan Your Trip
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+
+                    TravLife. All Rights Reserved.
+
+                </p>
+
+                <p>
+
+                    Designed &amp; Developed by
+
+                    <a href="https://github.com/NeerajMakhija32"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Neeraj Makhija
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========== FLOATING WHATSAPP ========== -->
+
+    <a href="contact.html"
+        class="floating-whatsapp"
+        id="whatsapp-btn"
+        aria-label="Contact TravLife on WhatsApp"
+        hidden>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ========== BACK TO TOP ========== -->
+
+    <button type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+        hidden>
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- ========== TOAST NOTIFICATION ========== -->
+
+    <div class="toast-container"
+        id="toast-container"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- ========== JAVASCRIPT ========== -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+
+</html>

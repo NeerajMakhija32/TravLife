@@ -1,0 +1,990 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore detailed tour itineraries, package inclusions, estimated prices and travel experiences with TravLife.">
+
+    <meta name="theme-color" content="#183d32">
+
+    <title>Package Details | TravLife</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS Animation -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="container top-bar-content">
+
+            <div class="top-bar-left">
+
+                <a class="company-phone">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>Contact Us</span>
+
+                </a>
+
+                <a class="company-email">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <span>Email Us</span>
+
+                </a>
+
+            </div>
+
+            <div class="top-bar-right">
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Explore Incredible India
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header id="header" class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-regular fa-compass"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>TravLife<span>.</span></h2>
+
+                    <small>JOURNEYS WORTH LIVING</small>
+
+                </div>
+
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+
+                <li>
+                    <a href="index.html"
+                        class="nav-link">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html"
+                        class="nav-link">About</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html"
+                        class="nav-link">Destinations</a>
+                </li>
+
+                <li>
+                    <a href="packages.html"
+                        class="nav-link active">Packages</a>
+                </li>
+
+                <li>
+                    <a href="gallery.html"
+                        class="nav-link">Gallery</a>
+                </li>
+
+                <li>
+                    <a href="contact.html"
+                        class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html"
+                    class="wishlist-btn"
+                    aria-label="View wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span id="wishlist-count">0</span>
+
+                </a>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary nav-book-btn">
+
+                    Plan Your Trip
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-controls="nav-menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= PAGE BANNER ================= -->
+
+        <section class="page-hero"
+            style="
+                background:
+                linear-gradient(
+                    rgba(15, 35, 27, 0.60),
+                    rgba(15, 35, 27, 0.80)
+                ),
+                url('images/hero.jpg')
+                center / cover no-repeat;
+            ">
+
+            <div class="container" data-aos="fade-up">
+
+                <span class="section-tag"
+                    style="color: #e4c69a;">
+
+                    YOUR NEXT UNFORGETTABLE JOURNEY
+
+                </span>
+
+                <h1>Tour Package Details</h1>
+
+                <p>
+
+                    Discover every detail of your journey
+                    before you start planning.
+
+                </p>
+
+                <div class="breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <a href="packages.html">Packages</a>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <span>Package Details</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DYNAMIC PACKAGE DETAILS ================= -->
+
+        <section class="section package-details-section">
+
+            <div class="container">
+
+                <div style="margin-bottom: 30px;">
+
+                    <a href="packages.html"
+                        class="btn btn-primary">
+
+                        <i class="fa-solid fa-arrow-left"></i>
+
+                        Back to Packages
+
+                    </a>
+
+                </div>
+
+
+                <!--
+                    Package details are generated automatically
+                    using the package ID from the URL.
+
+                    Dynamic content includes:
+
+                    1. Package Image
+                    2. Package Name
+                    3. Destination
+                    4. Duration
+                    5. Overview
+                    6. Day-by-day Itinerary
+                    7. Inclusions
+                    8. Exclusions
+                    9. Price Summary
+                    10. Booking Button
+                    11. Wishlist Button
+                -->
+
+                <div id="package-details">
+
+                    <div class="empty-state">
+
+                        <i class="fa-solid fa-spinner fa-spin"></i>
+
+                        <h3>Loading Package Details</h3>
+
+                        <p>
+
+                            Please wait while we prepare
+                            your travel information.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <noscript>
+
+                    <p>
+
+                        Please enable JavaScript
+                        to view package details.
+
+                    </p>
+
+                </noscript>
+
+
+                <!-- ================= PRICE NOTICE ================= -->
+
+                <div class="package-price-notice"
+                    style="
+                        padding: 20px;
+                        margin-top: 30px;
+                        border: 1px solid #c3a477;
+                        border-radius: 12px;
+                        background: #f8f5ee;
+                        color: #183d32;
+                    ">
+
+                    <h3 style="margin-bottom: 10px;">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                        Important Booking Information
+
+                    </h3>
+
+                    <p>
+
+                        All displayed package prices are
+                        indicative sample prices.
+
+                        Final prices depend on travel dates,
+                        accommodation, transport availability
+                        and individual requirements.
+
+                        Submitting an enquiry does not
+                        confirm a reservation or ticket booking.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BOOKING PROCESS ================= -->
+
+        <section class="section categories-section">
+
+            <div class="container">
+
+                <div class="section-heading centered"
+                    data-aos="fade-up">
+
+                    <div>
+
+                        <span class="section-tag">
+
+                            SIMPLE TRAVEL PLANNING
+
+                        </span>
+
+                        <h2>How To Plan Your Trip</h2>
+
+                        <p>
+
+                            Take the first step towards
+                            your next travel experience.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="category-grid">
+
+                    <article class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                        </div>
+
+                        <h3>01. Choose A Package</h3>
+
+                        <p>
+
+                            Explore destinations and select
+                            a package that matches your
+                            travel preferences.
+
+                        </p>
+
+                    </article>
+
+                    <article class="category-card"
+                        data-aos="fade-up"
+                        data-aos-delay="100">
+
+                        <div class="category-icon">
+
+                            <i class="fa-regular fa-calendar-days"></i>
+
+                        </div>
+
+                        <h3>02. Select Travel Details</h3>
+
+                        <p>
+
+                            Choose your preferred travel
+                            date and number of travellers.
+
+                        </p>
+
+                    </article>
+
+                    <article class="category-card"
+                        data-aos="fade-up"
+                        data-aos-delay="200">
+
+                        <div class="category-icon">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                        </div>
+
+                        <h3>03. Send An Enquiry</h3>
+
+                        <p>
+
+                            Share your travel requirements
+                            through the booking enquiry form.
+
+                        </p>
+
+                    </article>
+
+                    <article class="category-card"
+                        data-aos="fade-up"
+                        data-aos-delay="300">
+
+                        <div class="category-icon">
+
+                            <i class="fa-regular fa-circle-check"></i>
+
+                        </div>
+
+                        <h3>04. Receive Confirmation</h3>
+
+                        <p>
+
+                            Confirm availability, final pricing
+                            and booking terms with the agency
+                            before making a payment.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RELATED PACKAGES ================= -->
+
+        <section class="section packages-section">
+
+            <div class="container">
+
+                <div class="section-heading"
+                    data-aos="fade-up">
+
+                    <div>
+
+                        <span class="section-tag">
+
+                            MORE JOURNEYS TO EXPLORE
+
+                        </span>
+
+                        <h2>You May Also Like</h2>
+
+                        <p>
+
+                            Discover more travel experiences
+                            that might suit your preferences.
+
+                        </p>
+
+                    </div>
+
+                    <a href="packages.html"
+                        class="btn btn-primary">
+
+                        View All Packages
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Dynamic Related Packages -->
+
+                <div class="package-grid"
+                    id="related-packages">
+
+                    <!--
+                        Related packages are generated
+                        automatically using packages.js
+                    -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FAQ SECTION ================= -->
+
+        <section class="section faq-section">
+
+            <div class="container faq-grid">
+
+                <div class="faq-intro"
+                    data-aos="fade-right">
+
+                    <span class="section-tag">
+
+                        BEFORE YOU TRAVEL
+
+                    </span>
+
+                    <h2>Frequently Asked Questions</h2>
+
+                    <p>
+
+                        Find answers to common questions
+                        about tour packages, travel planning
+                        and booking enquiries.
+
+                    </p>
+
+                    <a href="contact.html"
+                        class="btn btn-primary">
+
+                        Have More Questions?
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="faq-list"
+                    data-aos="fade-left">
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Is the displayed package price final?
+
+                        </summary>
+
+                        <p>
+
+                            No. Displayed prices are indicative
+                            estimates per person. Final prices
+                            depend on your travel dates,
+                            accommodation, transport and
+                            other requirements.
+
+                        </p>
+
+                    </details>
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Can I customize the itinerary?
+
+                        </summary>
+
+                        <p>
+
+                            Yes. You can request changes to
+                            your itinerary using the custom
+                            trip form. Changes are subject
+                            to availability and final quotation.
+
+                        </p>
+
+                    </details>
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Are flights and train tickets included?
+
+                        </summary>
+
+                        <p>
+
+                            Please check the inclusions and
+                            exclusions of your selected package.
+                            Transport tickets should not be
+                            assumed to be included unless
+                            explicitly confirmed.
+
+                        </p>
+
+                    </details>
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            How do I confirm my booking?
+
+                        </summary>
+
+                        <p>
+
+                            Submit a booking enquiry with your
+                            preferred dates and traveller details.
+                            A reservation is confirmed only
+                            after the agency verifies availability,
+                            pricing and booking terms.
+
+                        </p>
+
+                    </details>
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            What is the cancellation policy?
+
+                        </summary>
+
+                        <p>
+
+                            Cancellation and refund terms
+                            depend on the selected package,
+                            accommodation and service providers.
+                            Request the applicable written
+                            policy before confirming a booking.
+
+                        </p>
+
+                    </details>
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Can I book international trips?
+
+                        </summary>
+
+                        <p>
+
+                            TravLife currently focuses on
+                            domestic travel destinations
+                            within India.
+
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CUSTOM TRIP CTA ================= -->
+
+        <section class="custom-trip-section">
+
+            <div class="custom-trip-overlay"></div>
+
+            <div class="container">
+
+                <div class="custom-trip-content"
+                    data-aos="fade-up">
+
+                    <span class="section-tag">
+
+                        MAKE THE JOURNEY YOURS
+
+                    </span>
+
+                    <h2>
+
+                        A Journey Designed
+                        <br>
+                        Around You.
+
+                    </h2>
+
+                    <p>
+
+                        Want a different hotel, a longer stay
+                        or a personalized itinerary?
+
+                        Share your preferences and request
+                        a custom travel plan.
+
+                    </p>
+
+                    <a href="custom-trip.html"
+                        class="btn btn-primary">
+
+                        Customize My Trip
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+
+                    <a href="index.html"
+                        class="logo footer-logo">
+
+                        <div class="logo-icon">
+
+                            <i class="fa-regular fa-compass"></i>
+
+                        </div>
+
+                        <div class="logo-text">
+
+                            <h2>TravLife<span>.</span></h2>
+
+                            <small>JOURNEYS WORTH LIVING</small>
+
+                        </div>
+
+                    </a>
+
+                    <p>
+
+                        Discover the beauty of India
+                        through thoughtfully planned
+                        travel experiences.
+
+                    </p>
+
+                    <div class="social-links"
+                        id="footer-social-links">
+
+                    </div>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">About Us</a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html">Destinations</a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html">Tour Packages</a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">Contact Us</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Travel Experiences</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="packages.html?category=family">
+                                Family Holidays
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?category=honeymoon">
+                                Honeymoon Packages
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?category=adventure">
+                                Adventure Tours
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?category=group">
+                                Group Tours
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?category=spiritual">
+                                Spiritual Tours
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="custom-trip.html">
+                                Custom Trips
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-contact">
+
+                    <h3>Get In Touch</h3>
+
+                    <div class="contact-item">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span class="company-address">
+                            India
+                        </span>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <a class="company-phone">
+                            Contact Us
+                        </a>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <a class="company-email">
+                            Email Us
+                        </a>
+
+                    </div>
+
+                    <a href="custom-trip.html"
+                        class="btn btn-primary footer-btn">
+
+                        Plan Your Trip
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <div class="footer-bottom-content">
+
+                    <p>
+
+                        &copy;
+                        <span id="current-year">2026</span>
+                        TravLife. All Rights Reserved.
+
+                    </p>
+
+                    <p>
+
+                        Designed &amp; Developed by
+
+                        <a href="https://github.com/NeerajMakhija32"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Neeraj Makhija
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= FLOATING BUTTONS ================= -->
+
+    <a id="whatsapp-btn"
+        class="floating-whatsapp"
+        aria-label="Contact on WhatsApp"
+        hidden>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <button type="button"
+        id="back-to-top"
+        class="back-to-top"
+        aria-label="Back to top"
+        hidden>
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <div id="toast-container"
+        class="toast-container"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Customize your Indian holiday with TravLife according to your destination and travel preferences.">
+
+    <title>Customize Your Trip | TravLife</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- External CSS -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- CUSTOM TRIP STYLING -->
+
+    <style>
+
+        .custom-trip-page .booking-sidebar {
+            position: static;
+        }
+
+        .custom-trip-page .booking-price-row {
+            flex-wrap: wrap;
+        }
+
+        .custom-trip-page strong {
+            overflow-wrap: anywhere;
+        }
+
+        .custom-trip-page .booking-summary {
+            border-top: 4px solid var(--accent);
+        }
+
+        .custom-trip-page .booking-summary h2 {
+            margin-bottom: 18px;
+        }
+
+        .custom-trip-page .booking-note {
+            padding-top: 16px;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        #custom-trip-submit {
+            width: 100%;
+            min-height: 52px;
+            font-size: 15px;
+        }
+
+        #custom-trip-status {
+            font-size: 13px;
+            color: var(--primary);
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        #trip-preview {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font: inherit;
+            font-size: 14px;
+            line-height: 1.7;
+            padding: 18px;
+            background: var(--background);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+        }
+
+        .custom-trip-steps {
+            text-align: left;
+        }
+
+        .custom-trip-steps p {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .custom-trip-steps i {
+            color: var(--primary);
+            margin-top: 4px;
+        }
+
+        .custom-trip-page .booking-price-row i {
+            color: var(--accent);
+            margin-right: 7px;
+        }
+
+        .custom-trip-page .booking-price-row strong {
+            max-width: 100%;
+        }
+
+        @media (min-width: 993px) and (min-height: 1050px) {
+
+            .custom-trip-page .booking-sidebar {
+                position: sticky;
+                top: 110px;
+            }
+
+        }
+
+        @media (max-width: 768px) {
+
+            .custom-trip-page .booking-sidebar {
+                position: static;
+            }
+
+            .custom-trip-page .booking-price-row {
+                font-size: 13px;
+                gap: 10px;
+            }
+
+            #trip-preview {
+                padding: 15px;
+                font-size: 13px;
+            }
+
+        }
+
+        @media (max-width: 480px) {
+
+            .custom-trip-hero h1 {
+                font-size: 32px;
+            }
+
+            .custom-trip-page .booking-summary h2 {
+                font-size: 25px;
+            }
+
+            #custom-trip-submit {
+                font-size: 14px;
+                padding: 14px 12px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ========== TOP BAR ========== -->
+
+    <div class="top-bar">
+
+        <div class="container top-bar-content">
+
+            <div class="top-contact">
+
+                <a href="contact.html" class="company-phone">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>Contact Our Travel Experts</span>
+
+                </a>
+
+                <a href="contact.html" class="company-email">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Send an Enquiry</span>
+
+                </a>
+
+            </div>
+
+            <div class="top-right">
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Explore Incredible India
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========== NAVBAR ========== -->
+
+    <header class="header" id="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-compass"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>Trav<span>Life.</span></h2>
+
+                    <small>EXPLORE INCREDIBLE INDIA</small>
+
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu"
+                id="nav-menu"
+                aria-label="Main navigation">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="about.html" class="nav-link">
+                    About Us
+                </a>
+
+                <a href="destinations.html" class="nav-link">
+                    Destinations
+                </a>
+
+                <a href="packages.html" class="nav-link">
+                    Tour Packages
+                </a>
+
+                <a href="gallery.html" class="nav-link">
+                    Gallery
+                </a>
+
+                <a href="contact.html" class="nav-link">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html"
+                    class="wishlist-btn"
+                    aria-label="View wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span id="wishlist-count">0</span>
+
+                </a>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary nav-book-btn"
+                    aria-current="page">
+
+                    Plan My Trip
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- ========== HERO SECTION ========== -->
+
+        <section class="page-hero booking-hero custom-trip-hero">
+
+            <div class="container">
+
+                <h1>Your Journey. Your Way.</h1>
+
+                <p>
+
+                    From peaceful mountain escapes to luxury
+                    beach holidays, let us help you plan
+                    an Indian adventure made for you.
+
+                </p>
+
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <i class="fa-solid fa-angle-right"></i>
+
+                    <span aria-current="page">
+                        Customize Your Trip
+                    </span>
+
+                </nav>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========== CUSTOM TRIP SECTION ========== -->
+
+        <section class="section booking-section custom-trip-page">
+
+            <div class="container package-details-grid booking-layout">
+
+                <!-- CUSTOM TRIP FORM -->
+
+                <form class="form-card booking-form"
+                    id="trip-planner"
+                    method="post"
+                    onsubmit="return false;">
+
+                    <div class="booking-form-heading">
+
+                        <span class="section-tag">
+
+                            PERSONALIZED HOLIDAYS
+
+                        </span>
+
+                        <h2>Design Your Dream Trip</h2>
+
+                        <p>
+                            Fields marked with * are required.
+                        </p>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <!-- DESTINATION -->
+
+                        <div class="form-group">
+
+                            <label for="custom-destination">
+
+                                Destination *
+
+                            </label>
+
+                            <select id="custom-destination"
+                                name="destination"
+                                required>
+
+                                <option value="">
+                                    Select Destination
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- TRIP TYPE -->
+
+                        <div class="form-group">
+
+                            <label for="custom-category">
+
+                                Trip Type *
+
+                            </label>
+
+                            <select id="custom-category"
+                                name="category"
+                                required>
+
+                                <option value="">
+                                    Select Trip Type
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- DEPARTURE DATE -->
+
+                        <div class="form-group">
+
+                            <label for="custom-date">
+
+                                Departure Date *
+
+                            </label>
+
+                            <input type="date"
+                                id="custom-date"
+                                name="travelDate"
+                                required>
+
+                        </div>
+
+
+                        <!-- TRIP DURATION -->
+
+                        <div class="form-group">
+
+                            <label for="custom-duration">
+
+                                Trip Duration (Days) *
+
+                            </label>
+
+                            <input type="number"
+                                id="custom-duration"
+                                name="duration"
+                                min="1"
+                                max="30"
+                                step="1"
+                                value="5"
+                                required>
+
+                        </div>
+
+
+                        <!-- ADULTS -->
+
+                        <div class="form-group">
+
+                            <label for="custom-adults">
+
+                                Adults *
+
+                            </label>
+
+                            <input type="number"
+                                id="custom-adults"
+                                name="adults"
+                                value="1"
+                                min="1"
+                                max="20"
+                                step="1"
+                                required>
+
+                        </div>
+
+
+                        <!-- CHILDREN -->
+
+                        <div class="form-group">
+
+                            <label for="custom-children">
+
+                                Children
+
+                            </label>
+
+                            <input type="number"
+                                id="custom-children"
+                                name="children"
+                                value="0"
+                                min="0"
+                                max="19"
+                                step="1"
+                                required>
+
+                        </div>
+
+
+                        <!-- HOTEL PREFERENCE -->
+
+                        <div class="form-group full-width">
+
+                            <label for="custom-hotel">
+
+                                Hotel Preference
+
+                            </label>
+
+                            <select id="custom-hotel"
+                                name="hotelType">
+
+                                <option value="Flexible">
+                                    Flexible
+                                </option>
+
+                                <option value="Economy Hotel">
+                                    Economy Hotel
+                                </option>
+
+                                <option value="Standard Hotel">
+                                    Standard Hotel
+                                </option>
+
+                                <option value="Premium Hotel">
+                                    Premium Hotel
+                                </option>
+
+                                <option value="Luxury Resort">
+                                    Luxury Resort
+                                </option>
+
+                                <option value="Homestay">
+                                    Homestay
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- CUSTOMER NAME -->
+
+                        <div class="form-group full-width">
+
+                            <label for="custom-name">
+
+                                Full Name *
+
+                            </label>
+
+                            <input type="text"
+                                id="custom-name"
+                                name="name"
+                                autocomplete="name"
+                                placeholder="Enter your full name"
+                                minlength="2"
+                                maxlength="100"
+                                required>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="form-group">
+
+                            <label for="custom-email">
+
+                                Email Address *
+
+                            </label>
+
+                            <input type="email"
+                                id="custom-email"
+                                name="email"
+                                autocomplete="email"
+                                placeholder="you@example.com"
+                                required>
+
+                        </div>
+
+
+                        <!-- MOBILE NUMBER -->
+
+                        <div class="form-group">
+
+                            <label for="custom-phone">
+
+                                Mobile Number *
+
+                            </label>
+
+                            <input type="tel"
+                                id="custom-phone"
+                                name="phone"
+                                autocomplete="tel"
+                                placeholder="Enter mobile number"
+                                maxlength="16"
+                                required>
+
+                        </div>
+
+
+                        <!-- DEPARTURE CITY -->
+
+                        <div class="form-group full-width">
+
+                            <label for="custom-city">
+
+                                Departure City
+
+                            </label>
+
+                            <input type="text"
+                                id="custom-city"
+                                name="city"
+                                placeholder="e.g. Jaipur"
+                                maxlength="100">
+
+                        </div>
+
+
+                        <!-- ADDITIONAL REQUIREMENTS -->
+
+                        <div class="form-group full-width">
+
+                            <label for="custom-requirements">
+
+                                Additional Requirements
+
+                            </label>
+
+                            <textarea
+                                id="custom-requirements"
+                                name="requirements"
+                                placeholder="Preferred places, sightseeing, transport, meals or other requirements..."
+                                maxlength="1000"></textarea>
+
+                        </div>
+
+
+                        <!-- CUSTOMER CONSENT -->
+
+                        <div class="form-group full-width">
+
+                            <label class="booking-consent">
+
+                                <input type="checkbox"
+                                    id="custom-consent"
+                                    name="consent"
+                                    required>
+
+                                I agree to share these details
+                                with TravLife for this enquiry.
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- SUBMIT BUTTON -->
+
+                        <div class="form-group full-width">
+
+                            <button type="submit"
+                                id="custom-trip-submit"
+                                class="btn btn-primary"
+                                disabled>
+
+                                <i class="fa-brands fa-whatsapp"></i>
+
+                                Request Custom Trip
+
+                            </button>
+
+                            <p id="custom-trip-status"
+                                role="status"
+                                aria-live="polite">
+
+                                Loading trip planner...
+
+                            </p>
+
+                            <pre id="trip-preview"
+                                tabindex="-1"
+                                hidden></pre>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+
+                <!-- ========== LIVE TRIP SUMMARY ========== -->
+
+                <aside class="booking-sidebar">
+
+                    <div class="form-card booking-summary">
+
+                        <span class="section-tag">
+
+                            YOUR PLAN
+
+                        </span>
+
+                        <h2>Trip Summary</h2>
+
+
+                        <!-- DESTINATION SUMMARY -->
+
+                        <div class="booking-price-row">
+
+                            <span>
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                Destination
+
+                            </span>
+
+                            <strong id="trip-place">
+
+                                Not selected
+
+                            </strong>
+
+                        </div>
+
+
+                        <!-- TRIP TYPE SUMMARY -->
+
+                        <div class="booking-price-row">
+
+                            <span>
+
+                                <i class="fa-solid fa-route"></i>
+
+                                Trip Type
+
+                            </span>
+
+                            <strong id="trip-type">
+
+                                Not selected
+
+                            </strong>
+
+                        </div>
+
+
+                        <!-- DEPARTURE SUMMARY -->
+
+                        <div class="booking-price-row">
+
+                            <span>
+
+                                <i class="fa-regular fa-calendar"></i>
+
+                                Departure
+
+                            </span>
+
+                            <strong id="trip-date">
+
+                                Not selected
+
+                            </strong>
+
+                        </div>
+
+
+                        <!-- HOTEL SUMMARY -->
+
+                        <div class="booking-price-row">
+
+                            <span>
+
+                                <i class="fa-solid fa-hotel"></i>
+
+                                Hotel
+
+                            </span>
+
+                            <strong id="trip-hotel">
+
+                                Flexible
+
+                            </strong>
+
+                        </div>
+
+
+                        <!-- TOTAL TRAVELLERS -->
+
+                        <div class="booking-price-row">
+
+                            <span>
+
+                                <i class="fa-solid fa-users"></i>
+
+                                Total Travellers
+
+                            </span>
+
+                            <strong id="custom-traveller-total">
+
+                                1
+
+                            </strong>
+
+                        </div>
+
+
+                        <!-- TRIP DURATION -->
+
+                        <div class="booking-price-row">
+
+                            <span>
+
+                                <i class="fa-regular fa-calendar-days"></i>
+
+                                Trip Duration
+
+                            </span>
+
+                            <strong id="custom-trip-duration">
+
+                                5 Days
+
+                            </strong>
+
+                        </div>
+
+
+                        <!-- INFORMATION -->
+
+                        <p class="booking-note">
+
+                            Our team will confirm availability
+                            and share a personalized quotation
+                            based on your travel preferences.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- ========== HOW IT WORKS ========== -->
+
+                    <div class="form-card booking-help">
+
+                        <div class="booking-help-icon">
+
+                            <i class="fa-solid fa-route"></i>
+
+                        </div>
+
+                        <h3>How It Works</h3>
+
+                        <div class="custom-trip-steps">
+
+                            <p>
+
+                                <i class="fa-solid fa-circle-check"></i>
+
+                                Share your travel preferences.
+
+                            </p>
+
+                            <p>
+
+                                <i class="fa-solid fa-circle-check"></i>
+
+                                Receive a personalized itinerary and quotation.
+
+                            </p>
+
+                            <p>
+
+                                <i class="fa-solid fa-circle-check"></i>
+
+                                Confirm your trip with our travel team.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ========== CUSTOMER ASSISTANCE ========== -->
+
+                    <div class="form-card booking-help">
+
+                        <div class="booking-help-icon">
+
+                            <i class="fa-solid fa-headset"></i>
+
+                        </div>
+
+                        <h3>Need Travel Assistance?</h3>
+
+                        <p>
+
+                            Contact our team for guidance
+                            while planning your holiday.
+
+                        </p>
+
+                        <a href="contact.html"
+                            class="btn btn-outline">
+
+                            Contact Our Team
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ========== FOOTER ========== -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo footer-logo">
+
+                    <div class="logo-icon">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                    </div>
+
+                    <div class="logo-text">
+
+                        <h2>Trav<span>Life.</span></h2>
+
+                        <small>EXPLORE INCREDIBLE INDIA</small>
+
+                    </div>
+
+                </a>
+
+                <p>
+
+                    Discover India through thoughtfully
+                    planned journeys and unforgettable
+                    experiences.
+
+                </p>
+
+                <div class="social-links"
+                    id="footer-social-links">
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <!-- POPULAR DESTINATIONS -->
+
+            <div class="footer-links">
+
+                <h3>Popular Destinations</h3>
+
+                <a href="packages.html?destination=kashmir">
+                    Kashmir
+                </a>
+
+                <a href="packages.html?destination=himachal">
+                    Himachal Pradesh
+                </a>
+
+                <a href="packages.html?destination=ladakh">
+                    Leh Ladakh
+                </a>
+
+                <a href="packages.html?destination=rajasthan">
+                    Rajasthan
+                </a>
+
+                <a href="packages.html?destination=goa">
+                    Goa
+                </a>
+
+                <a href="packages.html?destination=kerala">
+                    Kerala
+                </a>
+
+            </div>
+
+
+            <!-- CONTACT DETAILS -->
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span class="company-address">
+
+                        Office details coming soon
+
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="contact.html"
+                        class="company-phone">
+
+                        Contact Our Team
+
+                    </a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="contact.html"
+                        class="company-email">
+
+                        Send an Enquiry
+
+                    </a>
+
+                </div>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary footer-btn">
+
+                    Plan Your Trip
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+
+                    TravLife. All Rights Reserved.
+
+                </p>
+
+                <p>
+
+                    Designed &amp; Developed by
+
+                    <a href="https://github.com/NeerajMakhija32"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Neeraj Makhija
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ========== FLOATING WHATSAPP ========== -->
+
+    <a href="contact.html"
+        class="floating-whatsapp"
+        id="whatsapp-btn"
+        aria-label="Contact TravLife on WhatsApp"
+        hidden>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ========== BACK TO TOP ========== -->
+
+    <button type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+        hidden>
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- TOAST NOTIFICATION -->
+
+    <div class="toast-container"
+        id="toast-container"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- ========== JAVASCRIPT ========== -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script type="module" src="js/script.js"></script>
+
+
+    <!-- ========== CUSTOM TRIP FUNCTIONALITY ========== -->
+
+</body>
+</html>

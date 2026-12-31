@@ -1,0 +1,1615 @@
+/* ========================================
+   TRAVLIFE - PREMIUM UI POLISHING
+   Developed by Neeraj Makhija
+======================================== */
+
+
+/* ================= BRAND COLORS ================= */
+
+:root {
+    --polish-green: #183d32;
+    --polish-dark: #102d24;
+    --polish-gold: #c3a477;
+    --polish-champagne: #e0c49b;
+    --polish-cream: #f8f5ee;
+    --polish-white: #fffdf9;
+}
+
+
+/* ========================================
+   PREMIUM WEBSITE PRELOADER
+======================================== */
+
+.travlife-preloader {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: radial-gradient(
+        circle at center,
+        #204b3d 0%,
+        #14382d 45%,
+        #0b211b 100%
+    );
+
+    z-index: 99999;
+
+    overflow: hidden;
+
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.65s ease,
+        visibility 0.65s ease;
+}
+
+
+/* ================= PRELOADER BACKGROUND ================= */
+
+.travlife-preloader::before,
+.travlife-preloader::after {
+    content: "";
+
+    position: absolute;
+
+    border: 1px solid rgba(224, 196, 155, 0.07);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.travlife-preloader::before {
+    width: 650px;
+    height: 650px;
+}
+
+.travlife-preloader::after {
+    width: 850px;
+    height: 850px;
+
+    border-color: rgba(224, 196, 155, 0.05);
+}
+
+
+/* ================= LOADER CONTENT ================= */
+
+.travlife-loader-content {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 30px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    z-index: 2;
+}
+
+
+/* ================= COMPASS ================= */
+
+.travlife-loader-compass {
+    position: relative;
+
+    width: 135px;
+    height: 135px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 30px;
+
+    animation: compassAppear 0.8s ease both;
+}
+
+.travlife-loader-ring {
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid rgba(224, 196, 155, 0.18);
+    border-radius: 50%;
+
+    border-top-color: #e0c49b;
+    border-right-color: #e0c49b;
+
+    animation: loaderRotate 3s linear infinite;
+}
+
+.travlife-loader-inner-ring {
+    position: absolute;
+    inset: 10px;
+
+    border: 1px dashed rgba(224, 196, 155, 0.35);
+    border-radius: 50%;
+
+    animation: loaderReverse 12s linear infinite;
+}
+
+.travlife-loader-logo {
+    display: block;
+
+    width: 88px;
+    height: 88px;
+
+    object-fit: contain;
+
+    filter: drop-shadow(
+        0 0 20px rgba(224, 196, 155, 0.15)
+    );
+
+    animation: compassMovement 3s ease-in-out infinite;
+}
+
+
+/* ================= LOADER BRANDING ================= */
+
+.travlife-loader-title {
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 58px;
+    font-weight: 700;
+
+    line-height: 1.2;
+    letter-spacing: -1px;
+
+    color: #fffdf9;
+
+    margin: 0 0 14px;
+
+    animation: loaderTextAppear 0.8s ease both;
+}
+
+.travlife-loader-title span {
+    color: #e0c49b;
+}
+
+.travlife-loader-tagline {
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    letter-spacing: 4px;
+    text-transform: uppercase;
+
+    color: rgba(255, 255, 255, 0.75);
+
+    margin: 0 0 38px;
+
+    animation: loaderTextAppear 0.8s ease both;
+}
+
+
+/* ================= LOADING PROGRESS ================= */
+
+.travlife-loader-track {
+    position: relative;
+
+    width: 180px;
+    height: 2px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border-radius: 30px;
+
+    overflow: hidden;
+}
+
+.travlife-loader-progress {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 45%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #e0c49b,
+        #fff0d5
+    );
+
+    border-radius: 30px;
+
+    animation: loadingLine 1.5s ease-in-out infinite;
+}
+
+.travlife-loader-message {
+    margin: 22px 0 0;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 13px;
+    font-weight: 400;
+
+    letter-spacing: 0.8px;
+
+    color: rgba(255, 255, 255, 0.69);
+
+    animation: loadingText 2s ease-in-out infinite;
+}
+
+
+/* ================= PRELOADER EXIT ================= */
+
+.travlife-preloader.loader-hidden {
+    opacity: 0;
+    visibility: hidden;
+
+    pointer-events: none;
+}
+
+.travlife-preloader.loader-hidden
+.travlife-loader-content {
+    transform: translateY(-15px);
+
+    transition: transform 0.65s ease;
+}
+
+
+/* ========================================
+   PRELOADER ANIMATIONS
+======================================== */
+
+@keyframes loaderRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes loaderReverse {
+
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+
+}
+
+@keyframes compassMovement {
+
+    0%, 100% {
+        transform: rotate(-8deg);
+    }
+
+    50% {
+        transform: rotate(10deg);
+    }
+
+}
+
+@keyframes compassAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.75);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes loaderTextAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes loadingLine {
+
+    0% {
+        transform: translateX(-110%);
+    }
+
+    100% {
+        transform: translateX(240%);
+    }
+
+}
+
+@keyframes loadingText {
+
+    0%, 100% {
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+}
+
+
+/* ========================================
+   GLOBAL WEBSITE POLISHING
+======================================== */
+
+html {
+    scroll-behavior: smooth;
+
+    scroll-padding-top: 100px;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #a98a5a #f8f5ee;
+}
+
+::selection {
+    background: #183d32;
+    color: #f1dbb7;
+}
+
+html::-webkit-scrollbar {
+    width: 9px;
+}
+
+html::-webkit-scrollbar-track {
+    background: #f8f5ee;
+}
+
+html::-webkit-scrollbar-thumb {
+    background: #b89968;
+
+    border-radius: 20px;
+
+    border: 2px solid #f8f5ee;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+    background: #183d32;
+}
+
+
+/* ================= BUTTON EFFECTS ================= */
+
+.btn {
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.btn:focus-visible {
+    outline: 3px solid #c3a477;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   PREMIUM NAVBAR
+======================================== */
+
+.header {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(248, 245, 238, 0.96);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid rgba(24, 61, 50, 0.08);
+
+    transition:
+        background 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.header.header-scrolled {
+    background: rgba(255, 253, 249, 0.94);
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border-bottom-color: rgba(195, 164, 119, 0.28);
+
+    box-shadow:
+        0 8px 35px rgba(24, 61, 50, 0.09);
+}
+
+.header .navbar {
+    transition: min-height 0.35s ease;
+}
+
+
+/* ================= LOGO ================= */
+
+.header .logo-icon {
+    transition:
+        transform 0.6s ease,
+        box-shadow 0.4s ease;
+}
+
+.header .logo:hover .logo-icon {
+    transform: rotate(-18deg);
+
+    box-shadow:
+        0 5px 18px rgba(24, 61, 50, 0.20);
+}
+
+
+/* ================= DESKTOP NAVIGATION ================= */
+
+@media (min-width: 1151px) {
+
+    .header .navbar {
+        min-height: 88px;
+    }
+
+    .header.header-scrolled .navbar {
+        min-height: 75px;
+    }
+
+    .header .nav-menu {
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: clamp(15px, 1.7vw, 30px);
+    }
+
+    .header .nav-link {
+        position: relative;
+
+        padding: 13px 0;
+
+        color: #38463e;
+
+        font-size: 14px;
+        font-weight: 600;
+
+        transition: color 0.3s ease;
+    }
+
+    .header .nav-link::after {
+        content: "";
+
+        position: absolute;
+
+        left: 0;
+        bottom: 4px;
+
+        width: 100%;
+        height: 2px;
+
+        background: linear-gradient(
+            90deg,
+            #b08c56,
+            #d8bb8f
+        );
+
+        border-radius: 20px;
+
+        transform: scaleX(0);
+
+        transform-origin: right;
+
+        transition:
+            transform 0.4s cubic-bezier(
+                0.22, 1, 0.36, 1
+            );
+    }
+
+    .header .nav-link:hover::after,
+    .header .nav-link.active::after {
+        transform: scaleX(1);
+
+        transform-origin: left;
+    }
+
+    .header .nav-link:hover,
+    .header .nav-link.active {
+        color: #183d32;
+    }
+
+    .header .nav-book-btn:hover {
+        transform: translateY(-3px);
+
+        box-shadow:
+            0 10px 25px rgba(24, 61, 50, 0.20);
+    }
+
+    .header .nav-book-btn i {
+        transition: transform 0.3s ease;
+    }
+
+    .header .nav-book-btn:hover i {
+        transform: translateX(4px);
+    }
+
+}
+
+
+/* ================= WISHLIST ================= */
+
+.header .wishlist-btn {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.header .wishlist-btn:hover {
+    transform: translateY(-2px);
+
+    color: #a34a4a;
+}
+
+.header .wishlist-btn span {
+    transition: transform 0.3s ease;
+}
+
+.header .wishlist-btn:hover span {
+    transform: scale(1.08);
+}
+
+
+/* ========================================
+   PREMIUM HAMBURGER BUTTON
+======================================== */
+
+.tl-menu-toggle {
+    display: none;
+
+    position: relative;
+
+    width: 46px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    padding: 0;
+
+    background: #f1eee5;
+
+    border: 1px solid #e0ded4;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.tl-menu-toggle:hover {
+    background: #e5ece4;
+
+    border-color: #c3a477;
+}
+
+.tl-menu-toggle:focus-visible {
+    outline: 3px solid #c3a477;
+
+    outline-offset: 4px;
+}
+
+.tl-hamburger {
+    width: 22px;
+    height: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.tl-hamburger span {
+    display: block;
+
+    width: 100%;
+    height: 2px;
+
+    background: #183d32;
+
+    border-radius: 10px;
+
+    transition:
+        transform 0.35s ease,
+        width 0.35s ease,
+        opacity 0.35s ease;
+}
+
+.tl-hamburger span:nth-child(2) {
+    width: 75%;
+}
+
+.tl-hamburger span:nth-child(3) {
+    width: 55%;
+}
+
+.tl-menu-toggle:hover .tl-hamburger span {
+    width: 100%;
+}
+
+.tl-menu-toggle[aria-expanded="true"]
+.tl-hamburger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.tl-menu-toggle[aria-expanded="true"]
+.tl-hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+.tl-menu-toggle[aria-expanded="true"]
+.tl-hamburger span:nth-child(3) {
+    width: 100%;
+
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* ========================================
+   MOBILE SIDEBAR
+======================================== */
+
+html.tl-menu-open,
+body.tl-menu-open {
+    overflow: hidden !important;
+}
+
+.tl-mobile-drawer,
+.tl-mobile-drawer * {
+    box-sizing: border-box;
+}
+
+.tl-mobile-drawer {
+    position: fixed;
+
+    inset: 0 0 0 auto;
+
+    width: min(88vw, 390px);
+
+    max-width: 100%;
+
+    height: 100vh;
+    height: 100dvh;
+
+    max-height: 100vh;
+    max-height: 100dvh;
+
+    margin: 0 0 0 auto;
+    padding: 0;
+
+    background: #fffdf9;
+
+    color: #183d32;
+
+    border: none;
+
+    border-left: 1px solid #e0ded4;
+
+    box-shadow:
+        -15px 0 60px rgba(8, 29, 23, 0.22);
+
+    overflow: hidden;
+
+    outline: none;
+}
+
+.tl-mobile-drawer:not([open]) {
+    display: none;
+}
+
+.tl-mobile-drawer[open] {
+    display: flex;
+
+    flex-direction: column;
+
+    animation:
+        tlDrawerOpen 0.4s cubic-bezier(
+            0.22, 1, 0.36, 1
+        );
+}
+
+
+/* ================= BACKGROUND BLUR ================= */
+
+.tl-mobile-drawer::backdrop {
+    background: rgba(6, 25, 19, 0.55);
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    animation: tlOverlayOpen 0.3s ease;
+}
+
+.tl-mobile-drawer.tl-closing {
+    animation: tlDrawerClose 0.28s ease forwards;
+}
+
+.tl-mobile-drawer.tl-closing::backdrop {
+    animation: tlOverlayClose 0.28s ease forwards;
+}
+
+
+/* ================= SIDEBAR HEADER ================= */
+
+.tl-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 25px 24px;
+
+    padding-top: max(
+        25px,
+        env(safe-area-inset-top)
+    );
+
+    background: #f8f5ee;
+
+    border-bottom: 1px solid #e7e2d7;
+
+    flex-shrink: 0;
+}
+
+.tl-drawer-brand {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    text-decoration: none;
+
+    color: #183d32;
+
+    min-width: 0;
+}
+
+.tl-drawer-brand img {
+    width: 46px;
+    height: 46px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+}
+
+.tl-drawer-brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.tl-drawer-brand-text strong {
+    font-family: "Playfair Display", serif;
+
+    font-size: 29px;
+    font-weight: 700;
+
+    color: #183d32;
+
+    line-height: 1.2;
+}
+
+.tl-drawer-brand-text strong span {
+    color: #a48556;
+}
+
+.tl-drawer-brand-text small {
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 7px;
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+
+    color: #756b58;
+
+    margin-top: 5px;
+}
+
+
+/* ================= CLOSE BUTTON ================= */
+
+.tl-drawer-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    border: 1px solid #deddd3;
+
+    border-radius: 12px;
+
+    background: #fffdf9;
+
+    color: #183d32;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.tl-drawer-close:hover {
+    background: #183d32;
+
+    border-color: #183d32;
+
+    color: #e0c49b;
+}
+
+.tl-drawer-close i {
+    transition: transform 0.3s ease;
+}
+
+.tl-drawer-close:hover i {
+    transform: rotate(90deg);
+}
+
+
+/* ================= SIDEBAR BODY ================= */
+
+.tl-drawer-body {
+    flex: 1;
+
+    min-height: 0;
+
+    overflow-y: auto;
+
+    overscroll-behavior: contain;
+
+    padding: 28px 22px;
+
+    scrollbar-width: thin;
+
+    scrollbar-color: #c3a477 transparent;
+}
+
+.tl-drawer-label {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 0 0 18px;
+
+    padding-left: 8px;
+
+    color: #907143;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    text-transform: uppercase;
+}
+
+.tl-drawer-label::before {
+    content: "";
+
+    width: 25px;
+    height: 1px;
+
+    background: #c3a477;
+}
+
+
+/* ================= SIDEBAR LINKS ================= */
+
+.tl-drawer-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+.tl-drawer-link {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    min-height: 55px;
+
+    padding: 14px 16px;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+
+    border-radius: 12px;
+
+    color: #354b40;
+
+    text-decoration: none;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.tl-drawer-link > i:first-child {
+    width: 23px;
+
+    text-align: center;
+
+    color: #9a7d50;
+
+    font-size: 17px;
+}
+
+.tl-drawer-link > i:last-child {
+    margin-left: auto;
+
+    color: #74897b;
+
+    font-size: 12px;
+
+    transition: transform 0.3s ease;
+}
+
+.tl-drawer-link:hover {
+    background: #edf2eb;
+
+    color: #183d32;
+}
+
+.tl-drawer-link:hover > i:last-child {
+    transform: translateX(3px);
+}
+
+.tl-drawer-link.active {
+    background: #183d32;
+
+    color: #ffffff;
+
+    border-color: #183d32;
+
+    box-shadow:
+        0 6px 18px rgba(24, 61, 50, 0.13);
+}
+
+.tl-drawer-link.active > i {
+    color: #e0c49b;
+}
+
+
+/* ================= SIDEBAR WISHLIST ================= */
+
+.tl-drawer-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 24px;
+    height: 24px;
+
+    padding: 0 6px;
+
+    border-radius: 20px;
+
+    background: #e5ece4;
+
+    color: #183d32;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.tl-drawer-link.active .tl-drawer-count {
+    background: #e0c49b;
+
+    color: #183d32;
+}
+
+
+/* ================= SIDEBAR DIVIDER ================= */
+
+.tl-drawer-divider {
+    width: 100%;
+    height: 1px;
+
+    margin: 25px 0;
+
+    background: #e7e2d7;
+
+    border: none;
+}
+
+
+/* ================= SIDEBAR ACTIONS ================= */
+
+.tl-drawer-actions {
+    display: flex;
+    flex-direction: column;
+
+    gap: 13px;
+}
+
+.tl-drawer-action {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 100%;
+
+    min-height: 55px;
+
+    padding: 16px 20px;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    transition: all 0.3s ease;
+}
+
+.tl-drawer-plan {
+    background: linear-gradient(
+        110deg,
+        #102d24,
+        #245344
+    );
+
+    border: 1px solid #183d32;
+
+    color: #ffffff;
+}
+
+.tl-drawer-plan:hover {
+    background: #102d24;
+
+    color: #e0c49b;
+}
+
+.tl-drawer-whatsapp {
+    background: #edf3eb;
+
+    border: 1px solid #cbdccc;
+
+    color: #183d32;
+}
+
+.tl-drawer-whatsapp i {
+    font-size: 22px;
+}
+
+.tl-drawer-whatsapp:hover {
+    background: #dfece0;
+
+    color: #102d24;
+}
+
+
+/* ================= SIDEBAR FOOTER ================= */
+
+.tl-drawer-footer {
+    padding: 22px 24px;
+
+    padding-bottom: max(
+        22px,
+        env(safe-area-inset-bottom)
+    );
+
+    border-top: 1px solid #e7e2d7;
+
+    background: #f8f5ee;
+
+    text-align: center;
+
+    flex-shrink: 0;
+}
+
+.tl-drawer-footer p {
+    margin: 0 0 10px;
+
+    font-family: "DM Sans", sans-serif;
+
+    font-size: 12px;
+
+    color: #68746b;
+
+    line-height: 1.6;
+}
+
+.tl-drawer-phone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    color: #183d32;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+.tl-drawer-phone i {
+    color: #98794c;
+
+    font-size: 15px;
+}
+
+
+/* ================= ACCESSIBILITY ================= */
+
+.tl-mobile-drawer a:focus-visible,
+.tl-mobile-drawer button:focus-visible {
+    outline: 3px solid #c3a477;
+
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   SIDEBAR ANIMATIONS
+======================================== */
+
+@keyframes tlDrawerOpen {
+
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes tlDrawerClose {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+
+}
+
+@keyframes tlOverlayOpen {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes tlOverlayClose {
+
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+
+/* ================= TABLETS & SMALL LAPTOPS ================= */
+
+@media (max-width: 1150px) {
+
+    .header .navbar {
+        min-height: 76px;
+    }
+
+    .header.header-scrolled .navbar {
+        min-height: 70px;
+    }
+
+    .header.tl-navigation-ready .menu-toggle {
+        display: none !important;
+    }
+
+    .header.tl-navigation-ready .nav-menu {
+        display: none !important;
+    }
+
+    .header.tl-navigation-ready .tl-menu-toggle {
+        display: grid;
+
+        place-items: center;
+    }
+
+}
+
+
+/* ================= TABLETS ================= */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 80px;
+    }
+
+    .header .navbar {
+        min-height: 73px;
+
+        gap: 12px;
+    }
+
+    .header.header-scrolled .navbar {
+        min-height: 66px;
+    }
+
+    .header .nav-actions {
+        gap: 12px;
+    }
+
+    .header .nav-book-btn {
+        display: none;
+    }
+
+    .header .tl-menu-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    .header .wishlist-btn {
+        width: 42px;
+        height: 44px;
+    }
+
+    .travlife-loader-compass {
+        width: 120px;
+        height: 120px;
+
+        margin-bottom: 26px;
+    }
+
+    .travlife-loader-logo {
+        width: 78px;
+        height: 78px;
+    }
+
+    .travlife-loader-title {
+        font-size: 48px;
+    }
+
+    .travlife-loader-tagline {
+        font-size: 10px;
+
+        letter-spacing: 3px;
+
+        margin-bottom: 32px;
+    }
+
+    .travlife-preloader::before {
+        width: 500px;
+        height: 500px;
+    }
+
+    .travlife-preloader::after {
+        width: 650px;
+        height: 650px;
+    }
+
+}
+
+
+/* ================= MOBILE NAVBAR ================= */
+
+@media (max-width: 560px) {
+
+    .header .navbar {
+        width: calc(100% - 32px);
+
+        margin-inline: auto;
+
+        padding-inline: 0;
+
+        min-height: 70px;
+    }
+
+    .header.header-scrolled .navbar {
+        min-height: 64px;
+    }
+
+    .header .logo {
+        gap: 9px;
+    }
+
+    .header .logo-icon {
+        width: 42px;
+        height: 42px;
+
+        font-size: 19px;
+    }
+
+    .header .logo-text h2 {
+        font-size: 25px;
+    }
+
+    .header .logo-text small {
+        font-size: 6px;
+
+        letter-spacing: 1.5px;
+    }
+
+    .header .nav-actions {
+        gap: 8px;
+    }
+
+    .header .tl-menu-toggle {
+        width: 44px;
+        height: 44px;
+
+        border-radius: 11px;
+    }
+
+    .tl-hamburger {
+        width: 20px;
+    }
+
+}
+
+
+/* ================= MOBILE PRELOADER ================= */
+
+@media (max-width: 480px) {
+
+    .travlife-loader-content {
+        padding: 20px;
+    }
+
+    .travlife-loader-compass {
+        width: 105px;
+        height: 105px;
+
+        margin-bottom: 24px;
+    }
+
+    .travlife-loader-logo {
+        width: 67px;
+        height: 67px;
+    }
+
+    .travlife-loader-title {
+        font-size: 43px;
+    }
+
+    .travlife-loader-tagline {
+        font-size: 9px;
+
+        letter-spacing: 2.5px;
+
+        margin-bottom: 30px;
+    }
+
+    .travlife-loader-track {
+        width: 150px;
+    }
+
+    .travlife-loader-message {
+        font-size: 12px;
+    }
+
+    .travlife-preloader::before {
+        width: 350px;
+        height: 350px;
+    }
+
+    .travlife-preloader::after {
+        width: 480px;
+        height: 480px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 375px) {
+
+    .header .navbar {
+        width: calc(100% - 24px);
+
+        gap: 6px;
+    }
+
+    .header .logo-icon {
+        width: 37px;
+        height: 37px;
+
+        font-size: 17px;
+    }
+
+    .header .logo-text h2 {
+        font-size: 22px;
+    }
+
+    .header .logo-text small {
+        font-size: 5.5px;
+
+        letter-spacing: 1.2px;
+    }
+
+    .header .nav-actions {
+        gap: 5px;
+    }
+
+    .tl-drawer-header {
+        padding: 20px 16px;
+    }
+
+    .tl-drawer-brand img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .tl-drawer-brand-text strong {
+        font-size: 25px;
+    }
+
+    .tl-drawer-brand-text small {
+        font-size: 6px;
+    }
+
+    .tl-drawer-body {
+        padding: 23px 15px;
+    }
+
+    .tl-drawer-link {
+        font-size: 14px;
+
+        min-height: 50px;
+    }
+
+    .tl-drawer-footer {
+        padding: 18px;
+    }
+
+    .travlife-loader-title {
+        font-size: 38px;
+    }
+
+    .travlife-loader-tagline {
+        font-size: 8px;
+
+        letter-spacing: 2px;
+    }
+
+}
+
+
+/* ================= LANDSCAPE MOBILE ================= */
+
+@media (max-height: 500px) {
+
+    .tl-drawer-header {
+        padding: 12px 18px;
+    }
+
+    .tl-drawer-footer {
+        padding: 12px 18px;
+    }
+
+    .tl-drawer-body {
+        padding: 15px 18px;
+    }
+
+}
+
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .travlife-preloader,
+    .travlife-preloader *,
+    .tl-mobile-drawer,
+    .tl-mobile-drawer::backdrop,
+    .tl-mobile-drawer *,
+    .tl-hamburger span,
+    .header,
+    .header *,
+    .btn {
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+}
+
+
+/* ================= PRINT ================= */
+
+@media print {
+
+    .travlife-preloader,
+    .tl-mobile-drawer,
+    .tl-menu-toggle {
+        display: none !important;
+    }
+
+}

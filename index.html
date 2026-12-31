@@ -1,0 +1,2519 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>India Tour Packages &amp; Custom Holidays | TravLife</title>
+    <meta name="description" content="Explore India with TravLife. Compare tour packages for Kashmir, Goa, Kerala and more, or request a custom itinerary for your family holiday or honeymoon.">
+    <meta name="application-name" content="TravLife">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <!-- Use the public homepage and image URLs once the domain is final. -->
+    <link rel="canonical" href="./">
+    <link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high">
+
+    <!-- Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TravLife">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:title" content="Explore India with TravLife">
+    <meta property="og:description" content="Explore India with TravLife. Compare tour packages for Kashmir, Goa, Kerala and more, or request a custom itinerary for your family holiday or honeymoon.">
+    <meta property="og:url" content="./">
+    <meta property="og:image" content="images/hero.jpg">
+    <meta property="og:image:alt" content="Snow-covered hillside and wooden lodges in the Himalayas">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Explore India with TravLife">
+    <meta name="twitter:description" content="Explore India with TravLife. Compare tour packages for Kashmir, Goa, Kerala and more, or request a custom itinerary for your family holiday or honeymoon.">
+    <meta name="twitter:image" content="images/hero.jpg">
+    <meta name="twitter:image:alt" content="Snow-covered hillside and wooden lodges in the Himalayas">
+
+    <!-- Website information for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "TravLife",
+        "url": "./",
+        "inLanguage": "en-IN",
+        "description": "Explore India with TravLife. Compare tour packages for Kashmir, Goa, Kerala and more, or request a custom itinerary for your family holiday or honeymoon."
+    }
+    </script>
+
+    <meta name="theme-color" content="#183D32">
+
+    <meta name="author" content="Neeraj Makhija">
+
+    <!-- Favicon -->
+
+    <link rel="icon"
+        type="image/svg+xml"
+        href="images/favicon.svg">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS Animation -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Swiper CSS -->
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+    <!-- WhatsApp Travel Offers Styling -->
+
+    <style>
+
+        /* ================= TRAVEL OFFERS ================= */
+
+        .travel-offers-section {
+            position: relative;
+
+            background: linear-gradient(
+                110deg,
+                #102d24,
+                #183d32,
+                #245344
+            );
+
+            padding: 65px 0;
+
+            overflow: hidden;
+
+            border-bottom:
+                1px solid rgba(224, 196, 155, 0.18);
+        }
+
+        .travel-offers-section::before {
+            content: "";
+
+            position: absolute;
+
+            width: 400px;
+            height: 400px;
+
+            right: -130px;
+            top: -170px;
+
+            border: 1px solid rgba(224, 196, 155, 0.10);
+
+            border-radius: 50%;
+
+            pointer-events: none;
+        }
+
+        .travel-offers-section::after {
+            content: "";
+
+            position: absolute;
+
+            width: 520px;
+            height: 520px;
+
+            right: -170px;
+            top: -230px;
+
+            border: 1px solid rgba(224, 196, 155, 0.07);
+
+            border-radius: 50%;
+
+            pointer-events: none;
+        }
+
+        .travel-offers-container {
+            position: relative;
+
+            z-index: 2;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 45px;
+        }
+
+        .travel-offers-content {
+            display: flex;
+            align-items: center;
+
+            gap: 25px;
+
+            min-width: 0;
+        }
+
+        .travel-offers-icon {
+            width: 90px;
+            height: 90px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            flex-shrink: 0;
+
+            border: 1px solid rgba(224, 196, 155, 0.65);
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.04);
+
+            color: #e0c49b;
+
+            font-size: 36px;
+
+            transition: all 0.4s ease;
+        }
+
+        .travel-offers-icon:hover {
+            background: #e0c49b;
+
+            color: #183d32;
+
+            transform: rotate(-10deg);
+        }
+
+        .travel-offers-text {
+            max-width: 650px;
+        }
+
+        .travel-offers-tag {
+            display: inline-flex;
+            align-items: center;
+
+            gap: 10px;
+
+            font-size: 11px;
+            font-weight: 600;
+
+            letter-spacing: 3px;
+
+            color: #e0c49b;
+
+            margin-bottom: 13px;
+        }
+
+        .travel-offers-tag::before {
+            content: "";
+
+            width: 28px;
+            height: 1px;
+
+            background: #e0c49b;
+        }
+
+        .travel-offers-text h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(30px, 3vw, 42px);
+            font-weight: 700;
+
+            line-height: 1.3;
+
+            color: #ffffff;
+
+            margin: 0 0 12px;
+        }
+
+        .travel-offers-text h2 em {
+            font-weight: 500;
+
+            color: #e0c49b;
+        }
+
+        .travel-offers-text p {
+            font-size: 15px;
+
+            color: rgba(255, 255, 255, 0.80);
+
+            line-height: 1.8;
+
+            margin: 0;
+        }
+
+        .travel-offers-actions {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            gap: 12px;
+
+            flex-shrink: 0;
+        }
+
+        .travel-offers-section .travel-offers-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            gap: 13px;
+
+            min-height: 60px;
+
+            padding: 18px 28px;
+
+            box-sizing: border-box;
+
+            background: #e0c49b;
+
+            color: #102d24;
+
+            border: 1px solid #e0c49b;
+            border-radius: 12px;
+
+            font-family: "DM Sans", sans-serif;
+
+            font-size: 15px;
+            font-weight: 700;
+
+            text-align: center;
+            text-decoration: none;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 10px 30px rgba(0, 0, 0, 0.12);
+
+            transition: all 0.35s ease;
+        }
+
+        .travel-offers-btn .fa-whatsapp {
+            font-size: 24px;
+        }
+
+        .travel-offers-btn .fa-arrow-right {
+            font-size: 14px;
+
+            transition: transform 0.3s ease;
+        }
+
+        .travel-offers-section .travel-offers-btn:hover {
+            background: #fffdf9;
+
+            border-color: #fffdf9;
+
+            color: #183d32;
+
+            transform: translateY(-4px);
+
+            box-shadow:
+                0 15px 35px rgba(0, 0, 0, 0.18);
+        }
+
+        .travel-offers-btn:hover .fa-arrow-right {
+            transform: translateX(5px);
+        }
+
+        .travel-offers-btn:focus-visible {
+            outline: 3px solid #ffffff;
+
+            outline-offset: 5px;
+        }
+
+        .travel-offers-note {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            gap: 8px;
+
+            font-size: 12px;
+
+            color: rgba(255, 255, 255, 0.75);
+
+            text-align: center;
+        }
+
+        .travel-offers-note i {
+            color: #e0c49b;
+        }
+
+
+        /* ================= TABLETS ================= */
+
+        @media (max-width: 1000px) {
+
+            .travel-offers-container {
+                flex-direction: column;
+
+                gap: 30px;
+
+                text-align: center;
+            }
+
+            .travel-offers-content {
+                flex-direction: column;
+
+                gap: 22px;
+            }
+
+            .travel-offers-icon {
+                width: 75px;
+                height: 75px;
+
+                font-size: 31px;
+            }
+
+            .travel-offers-tag {
+                justify-content: center;
+            }
+
+            .travel-offers-tag::after {
+                content: "";
+
+                width: 28px;
+                height: 1px;
+
+                background: #e0c49b;
+            }
+
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 600px) {
+
+            .travel-offers-section {
+                padding: 50px 0;
+            }
+
+            .travel-offers-section .container {
+                width: calc(100% - 40px);
+
+                padding-inline: 0;
+
+                margin-inline: auto;
+            }
+
+            .travel-offers-container {
+                gap: 25px;
+            }
+
+            .travel-offers-content {
+                gap: 20px;
+            }
+
+            .travel-offers-icon {
+                width: 68px;
+                height: 68px;
+
+                font-size: 28px;
+            }
+
+            .travel-offers-tag {
+                font-size: 10px;
+
+                letter-spacing: 2px;
+            }
+
+            .travel-offers-text h2 {
+                font-size: 31px;
+            }
+
+            .travel-offers-text p {
+                font-size: 14px;
+
+                line-height: 1.8;
+            }
+
+            .travel-offers-actions {
+                width: 100%;
+            }
+
+            .travel-offers-section .travel-offers-btn {
+                width: 100%;
+
+                min-height: 55px;
+
+                padding: 16px 12px;
+
+                font-size: 14px;
+
+                gap: 10px;
+            }
+
+            .travel-offers-btn .fa-whatsapp {
+                font-size: 21px;
+            }
+
+            .travel-offers-note {
+                font-size: 12px;
+            }
+
+        }
+
+
+        /* ================= SMALL PHONES ================= */
+
+        @media (max-width: 360px) {
+
+            .travel-offers-text h2 {
+                font-size: 27px;
+            }
+
+            .travel-offers-section .travel-offers-btn {
+                font-size: 13px;
+            }
+
+            .travel-offers-btn .fa-arrow-right {
+                display: none;
+            }
+
+        }
+
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .travel-offers-icon,
+            .travel-offers-section .travel-offers-btn,
+            .travel-offers-btn .fa-arrow-right {
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="container top-bar-content">
+
+            <div class="top-contact">
+
+                <a href="contact.html" class="company-phone">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>Contact Our Travel Experts</span>
+
+                </a>
+
+                <a href="contact.html" class="company-email">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <span>Send an Enquiry</span>
+
+                </a>
+
+            </div>
+
+            <div class="top-right">
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Explore Incredible India
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header" id="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-compass"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>Trav<span>Life.</span></h2>
+
+                    <small>EXPLORE INCREDIBLE INDIA</small>
+
+                </div>
+
+            </a>
+
+
+            <nav class="nav-menu"
+                id="nav-menu"
+                aria-label="Main navigation">
+
+                <a href="index.html"
+                    class="nav-link active"
+                    aria-current="page">
+
+                    Home
+
+                </a>
+
+                <a href="about.html" class="nav-link">
+
+                    About Us
+
+                </a>
+
+                <a href="destinations.html" class="nav-link">
+
+                    Destinations
+
+                </a>
+
+                <a href="packages.html" class="nav-link">
+
+                    Tour Packages
+
+                </a>
+
+                <a href="gallery.html" class="nav-link">
+
+                    Gallery
+
+                </a>
+
+                <a href="contact.html" class="nav-link">
+
+                    Contact
+
+                </a>
+
+            </nav>
+
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html"
+                    class="wishlist-btn"
+                    aria-label="View wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span id="wishlist-count">0</span>
+
+                </a>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary nav-book-btn">
+
+                    Plan My Trip
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero-section" id="home">
+
+            <div class="hero-background"></div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="hero-badge"
+                        data-aos="fade-up">
+
+                        <i class="fa-solid fa-earth-asia"></i>
+
+                        Discover the Beauty of India
+
+                    </div>
+
+                    <h1 data-aos="fade-up"
+                        data-aos-delay="100">
+
+                        The Journey
+
+                        <br>
+
+                        Begins With
+
+                        <span>TravLife.</span>
+
+                    </h1>
+
+                    <p data-aos="fade-up"
+                        data-aos-delay="200">
+
+                        From the majestic Himalayas to the
+                        peaceful beaches of Goa, discover
+                        India's most beautiful destinations
+                        and create memories that last a lifetime.
+
+                    </p>
+
+                    <div class="hero-buttons"
+                        data-aos="fade-up"
+                        data-aos-delay="300">
+
+                        <a href="packages.html"
+                            class="btn btn-primary">
+
+                            Explore Packages
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a href="custom-trip.html"
+                            class="btn btn-outline-light">
+
+                            <i class="fa-solid fa-route"></i>
+
+                            Customize Your Trip
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-features">
+
+                        <span>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Domestic Tours
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Customized Trips
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Group Departures
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-location">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <div>
+
+                    <small>DISCOVER INDIA</small>
+
+                    <h4>The Incredible Himalayas</h4>
+
+                </div>
+
+            </div>
+
+
+            <a href="#trip-search"
+                class="scroll-indicator"
+                aria-label="Scroll to trip search">
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </a>
+
+        </section>
+
+
+        <!-- ================= TRIP SEARCH ================= -->
+
+        <section class="trip-search-section"
+            id="trip-search">
+
+            <div class="container">
+
+                <div class="trip-search-card"
+                    data-aos="fade-up">
+
+                    <div class="search-heading">
+
+                        <h3>
+
+                            <i class="fa-solid fa-map-location-dot"></i>
+
+                            Find Your Perfect Trip
+
+                        </h3>
+
+                        <p>
+                            Your next adventure is just
+                            a search away.
+                        </p>
+
+                    </div>
+
+
+                    <form id="trip-search-form"
+                        class="trip-search-form"
+                        action="packages.html"
+                        method="get">
+
+
+                        <!-- Destination -->
+
+                        <div class="search-field">
+
+                            <label for="search-destination">
+
+                                Destination
+
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                <select id="search-destination"
+                                    name="destination">
+
+                                    <option value="">Where to?</option>
+
+                                    <option value="kashmir">
+                                        Kashmir
+                                    </option>
+
+                                    <option value="himachal">
+                                        Himachal Pradesh
+                                    </option>
+
+                                    <option value="ladakh">
+                                        Leh Ladakh
+                                    </option>
+
+                                    <option value="rajasthan">
+                                        Rajasthan
+                                    </option>
+
+                                    <option value="goa">
+                                        Goa
+                                    </option>
+
+                                    <option value="kerala">
+                                        Kerala
+                                    </option>
+
+                                    <option value="uttarakhand">
+                                        Uttarakhand
+                                    </option>
+
+                                    <option value="meghalaya">
+                                        Meghalaya
+                                    </option>
+
+                                    <option value="andaman">
+                                        Andaman
+                                    </option>
+
+                                    <option value="varanasi">
+                                        Varanasi
+                                    </option>
+
+                                    <option value="spiti">
+                                        Spiti Valley
+                                    </option>
+
+                                    <option value="sikkim">
+                                        Sikkim
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Trip Type -->
+
+                        <div class="search-field">
+
+                            <label for="search-category">
+
+                                Trip Type
+
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-suitcase-rolling"></i>
+
+                                <select id="search-category"
+                                    name="category">
+
+                                    <option value="">
+                                        All Trip Types
+                                    </option>
+
+                                    <option value="family">
+                                        Family Trip
+                                    </option>
+
+                                    <option value="honeymoon">
+                                        Honeymoon
+                                    </option>
+
+                                    <option value="group">
+                                        Group Trip
+                                    </option>
+
+                                    <option value="adventure">
+                                        Adventure
+                                    </option>
+
+                                    <option value="spiritual">
+                                        Spiritual
+                                    </option>
+
+                                    <option value="weekend">
+                                        Weekend Getaway
+                                    </option>
+
+                                    <option value="corporate">
+                                        Corporate Trip
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Travel Date -->
+
+                        <div class="search-field">
+
+                            <label for="search-date">
+
+                                Travel Date
+
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-regular fa-calendar"></i>
+
+                                <input type="date"
+                                    id="search-date"
+                                    name="date">
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Budget Filter -->
+
+                        <div class="search-field">
+
+                            <label for="search-budget">
+
+                                Budget Per Person
+
+                            </label>
+
+                            <div class="input-wrapper">
+
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                                <select id="search-budget"
+                                    name="budget">
+
+                                    <option value="">
+                                        Any Budget
+                                    </option>
+
+                                    <option value="10000">
+                                        Under ₹10,000
+                                    </option>
+
+                                    <option value="20000">
+                                        Under ₹20,000
+                                    </option>
+
+                                    <option value="30000">
+                                        Under ₹30,000
+                                    </option>
+
+                                    <option value="50000">
+                                        Under ₹50,000
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+                        <button type="submit"
+                            class="btn btn-primary search-btn">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            Search Trips
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HIGHLIGHTS ================= -->
+
+        <section class="highlights-section">
+
+            <div class="container highlights-grid">
+
+                <div class="highlight-card"
+                    data-aos="fade-up">
+
+                    <div class="highlight-icon">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>12+</h3>
+
+                        <p>Featured Destinations</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="highlight-card"
+                    data-aos="fade-up"
+                    data-aos-delay="100">
+
+                    <div class="highlight-icon">
+
+                        <i class="fa-solid fa-route"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Pan India</h3>
+
+                        <p>Domestic Travel</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="highlight-card"
+                    data-aos="fade-up"
+                    data-aos-delay="200">
+
+                    <div class="highlight-icon">
+
+                        <i class="fa-solid fa-sliders"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Flexible</h3>
+
+                        <p>Customized Packages</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="highlight-card"
+                    data-aos="fade-up"
+                    data-aos-delay="300">
+
+                    <div class="highlight-icon">
+
+                        <i class="fa-solid fa-headset"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3>Personalized</h3>
+
+                        <p>Travel Assistance</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DESTINATIONS ================= -->
+
+        <section class="section destinations-section"
+            id="destinations">
+
+            <div class="container">
+
+                <div class="section-heading"
+                    data-aos="fade-up">
+
+                    <div>
+
+                        <span class="section-tag">
+
+                            EXPLORE INCREDIBLE INDIA
+
+                        </span>
+
+                        <h2>
+
+                            Popular <span>Destinations</span>
+
+                        </h2>
+
+                        <p>
+                            Discover beautiful landscapes,
+                            vibrant cultures and unforgettable
+                            experiences across India.
+                        </p>
+
+                    </div>
+
+                    <a href="destinations.html"
+                        class="btn btn-outline">
+
+                        View All Destinations
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Dynamic Destinations -->
+
+                <div class="destination-grid"
+                    id="featured-destinations">
+
+                    <p class="loading-text">
+
+                        Loading destinations...
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TOUR PACKAGES ================= -->
+
+        <section class="section packages-section"
+            id="packages">
+
+            <div class="container">
+
+                <div class="section-heading"
+                    data-aos="fade-up">
+
+                    <div>
+
+                        <span class="section-tag">
+
+                            HANDPICKED EXPERIENCES
+
+                        </span>
+
+                        <h2>
+
+                            Trending <span>Tour Packages</span>
+
+                        </h2>
+
+                        <p>
+                            Find your next adventure with
+                            carefully planned domestic travel
+                            experiences.
+                        </p>
+
+                    </div>
+
+                    <a href="packages.html"
+                        class="btn btn-outline">
+
+                        View All Packages
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <!-- Package Filters -->
+
+                <div class="package-filters"
+                    id="home-package-filters">
+
+                    <button type="button"
+                        class="filter-btn active"
+                        data-category="all"
+                        aria-pressed="true">
+
+                        All Packages
+
+                    </button>
+
+                    <button type="button"
+                        class="filter-btn"
+                        data-category="family"
+                        aria-pressed="false">
+
+                        Family
+
+                    </button>
+
+                    <button type="button"
+                        class="filter-btn"
+                        data-category="honeymoon"
+                        aria-pressed="false">
+
+                        Honeymoon
+
+                    </button>
+
+                    <button type="button"
+                        class="filter-btn"
+                        data-category="group"
+                        aria-pressed="false">
+
+                        Group Trips
+
+                    </button>
+
+                    <button type="button"
+                        class="filter-btn"
+                        data-category="adventure"
+                        aria-pressed="false">
+
+                        Adventure
+
+                    </button>
+
+                    <button type="button"
+                        class="filter-btn"
+                        data-category="spiritual"
+                        aria-pressed="false">
+
+                        Spiritual
+
+                    </button>
+
+                </div>
+
+
+                <!-- Dynamic Package Cards -->
+
+                <div class="package-grid"
+                    id="featured-packages">
+
+                    <p class="loading-text">
+
+                        Loading tour packages...
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRAVEL CATEGORIES ================= -->
+
+        <section class="section categories-section">
+
+            <div class="container">
+
+                <div class="section-heading centered"
+                    data-aos="fade-up">
+
+                    <span class="section-tag">
+
+                        TRAVEL YOUR WAY
+
+                    </span>
+
+                    <h2>
+
+                        What's Your <span>Travel Style?</span>
+
+                    </h2>
+
+                    <p>
+                        Discover the perfect travel experience
+                        for every kind of traveller.
+                    </p>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <!-- Family -->
+
+                    <a href="packages.html?category=family"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-people-roof"></i>
+
+                        </div>
+
+                        <h3>Family Holidays</h3>
+
+                        <p>
+                            Create beautiful memories
+                            with your loved ones.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Honeymoon -->
+
+                    <a href="packages.html?category=honeymoon"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-heart"></i>
+
+                        </div>
+
+                        <h3>Honeymoon Trips</h3>
+
+                        <p>
+                            Romantic escapes for your
+                            special journey.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Group Trips -->
+
+                    <a href="packages.html?category=group"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-users"></i>
+
+                        </div>
+
+                        <h3>Group Tours</h3>
+
+                        <p>
+                            Explore incredible destinations
+                            together.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Adventure -->
+
+                    <a href="packages.html?category=adventure"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-person-hiking"></i>
+
+                        </div>
+
+                        <h3>Adventure Tours</h3>
+
+                        <p>
+                            Discover thrilling outdoor
+                            experiences.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Spiritual -->
+
+                    <a href="packages.html?category=spiritual"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-om"></i>
+
+                        </div>
+
+                        <h3>Spiritual Journeys</h3>
+
+                        <p>
+                            Explore India's sacred
+                            destinations.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Weekend -->
+
+                    <a href="packages.html?category=weekend"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-umbrella-beach"></i>
+
+                        </div>
+
+                        <h3>Weekend Getaways</h3>
+
+                        <p>
+                            Take a refreshing break
+                            from everyday life.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Corporate -->
+
+                    <a href="packages.html?category=corporate"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-briefcase"></i>
+
+                        </div>
+
+                        <h3>Corporate Trips</h3>
+
+                        <p>
+                            Memorable travel experiences
+                            for teams.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <!-- Custom Trips -->
+
+                    <a href="custom-trip.html"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-route"></i>
+
+                        </div>
+
+                        <h3>Customized Trips</h3>
+
+                        <p>
+                            Design a journey around
+                            your preferences.
+                        </p>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT US ================= -->
+
+        <section class="section about-section">
+
+            <div class="container about-grid">
+
+                <div class="about-images"
+                    data-aos="fade-right">
+
+                    <img src="images/about-main.jpg"
+                        alt="Ornately painted entrance with a carved doorway"
+                        class="about-main-image"
+                        loading="lazy" decoding="async">
+
+                    <img src="images/about-small.jpg"
+                        alt="A boat on calm backwaters lined with palm trees"
+                        class="about-small-image"
+                        loading="lazy" decoding="async">
+
+                    <div class="about-image-badge">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                        <h3>Incredible India</h3>
+
+                        <p>Endless Experiences</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="about-content"
+                    data-aos="fade-left">
+
+                    <span class="section-tag">
+
+                        WHY CHOOSE TRAVLIFE?
+
+                    </span>
+
+                    <h2>
+
+                        More Than a Trip.
+
+                        <span>A Lifetime of Memories.</span>
+
+                    </h2>
+
+                    <p>
+                        At TravLife, we believe that travelling
+                        is about more than visiting new places.
+                        It is about discovering cultures,
+                        meeting people and creating meaningful
+                        memories.
+                    </p>
+
+
+                    <div class="benefits-list">
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-map"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>
+                                    Thoughtfully Planned Itineraries
+                                </h4>
+
+                                <p>
+                                    Explore each destination
+                                    at a comfortable pace.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-wallet"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>Transparent Pricing</h4>
+
+                                <p>
+                                    Understand package inclusions
+                                    and exclusions before booking.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-sliders"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>Customized Experiences</h4>
+
+                                <p>
+                                    Plan a holiday according
+                                    to your interests and preferences.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-headset"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>Personal Travel Assistance</h4>
+
+                                <p>
+                                    Get guidance while planning
+                                    your journey.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <a href="about.html"
+                        class="btn btn-primary">
+
+                        More About Us
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CUSTOM TRIP BANNER ================= -->
+
+        <section class="custom-trip-section">
+
+            <div class="custom-trip-overlay"></div>
+
+            <div class="container custom-trip-content"
+                data-aos="fade-up">
+
+                <span class="section-tag">
+
+                    YOUR JOURNEY, YOUR WAY
+
+                </span>
+
+                <h2>
+
+                    Can't Find Your
+
+                    <br>
+
+                    <span>Perfect Trip?</span>
+
+                </h2>
+
+                <p>
+                    Tell us where you want to go, when you
+                    want to travel and what you love to explore.
+                    Let's plan an Indian holiday made just for you.
+                </p>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary">
+
+                    <i class="fa-solid fa-route"></i>
+
+                    Customize My Trip
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TESTIMONIALS ================= -->
+
+        <section class="section testimonials-section"
+            id="home-testimonials"
+            hidden>
+
+            <div class="container">
+
+                <div class="section-heading centered"
+                    data-aos="fade-up">
+
+                    <span class="section-tag">
+
+                        TRAVEL STORIES
+
+                    </span>
+
+                    <h2>
+
+                        Memories From <span>The Journey</span>
+
+                    </h2>
+
+                    <p>
+                        Experiences shared by our travellers.
+                    </p>
+
+                </div>
+
+                <div class="swiper testimonial-slider"
+                    id="testimonial-slider">
+
+                    <div class="swiper-wrapper"
+                        id="testimonials-container">
+
+                        <!-- Verified customer reviews -->
+
+                        <div class="swiper-slide">
+
+                            <div class="testimonial-card">
+
+                                <div class="testimonial-quote">
+
+                                    <i class="fa-solid fa-quote-left"></i>
+
+                                </div>
+
+                                <h3>
+                                    Traveller Stories Coming Soon
+                                </h3>
+
+                                <p>
+                                    This section will feature verified
+                                    reviews and experiences shared
+                                    by TravLife customers.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FAQ SECTION ================= -->
+
+        <section class="section faq-section">
+
+            <div class="container faq-grid">
+
+                <div class="faq-intro"
+                    data-aos="fade-right">
+
+                    <span class="section-tag">
+
+                        NEED HELP?
+
+                    </span>
+
+                    <h2>
+
+                        Frequently Asked
+
+                        <span>Questions</span>
+
+                    </h2>
+
+                    <p>
+                        Everything you need to know before
+                        planning your next adventure.
+                    </p>
+
+                    <a href="contact.html"
+                        class="btn btn-primary">
+
+                        Contact Our Team
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+
+                <div class="faq-list"
+                    data-aos="fade-left">
+
+                    <!-- FAQ 1 -->
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Does TravLife offer international tours?
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </summary>
+
+                        <p>
+                            TravLife focuses on domestic travel
+                            packages and destinations within India.
+                        </p>
+
+                    </details>
+
+
+                    <!-- FAQ 2 -->
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Can I customize my travel package?
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </summary>
+
+                        <p>
+                            You can submit your preferred
+                            destination, travel dates, hotel
+                            preferences and special requirements
+                            through our custom trip enquiry form.
+                        </p>
+
+                    </details>
+
+
+                    <!-- FAQ 3 -->
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            What is included in a tour package?
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </summary>
+
+                        <p>
+                            Inclusions vary by package. Check
+                            the individual package details for
+                            information about accommodation,
+                            meals, transportation and sightseeing.
+                        </p>
+
+                    </details>
+
+
+                    <!-- FAQ 4 -->
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            How can I book a trip?
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </summary>
+
+                        <p>
+                            Select your preferred package and
+                            submit a booking enquiry. The travel
+                            team must confirm availability,
+                            pricing and booking terms before
+                            your reservation is finalized.
+                        </p>
+
+                    </details>
+
+
+                    <!-- FAQ 5 -->
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            Are package prices per person?
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </summary>
+
+                        <p>
+                            Displayed package prices are indicative
+                            per-person rates unless stated otherwise.
+                            Final prices depend on dates, group
+                            size and package requirements.
+                        </p>
+
+                    </details>
+
+
+                    <!-- FAQ 6 -->
+
+                    <details class="faq-item">
+
+                        <summary>
+
+                            What is the cancellation policy?
+
+                            <i class="fa-solid fa-plus"></i>
+
+                        </summary>
+
+                        <p>
+                            Cancellation terms depend on the
+                            selected package and travel arrangements.
+                            Request the applicable policy before
+                            confirming your booking.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             WHATSAPP TRAVEL OFFERS
+        ======================================== -->
+
+        <section class="travel-offers-section"
+            aria-labelledby="travel-offers-heading">
+
+            <div class="container travel-offers-container">
+
+                <div class="travel-offers-content">
+
+                    <div class="travel-offers-icon">
+
+                        <i class="fa-regular fa-paper-plane"
+                            aria-hidden="true"></i>
+
+                    </div>
+
+                    <div class="travel-offers-text">
+
+                        <span class="travel-offers-tag">
+
+                            TRAVEL INSPIRATION
+
+                        </span>
+
+                        <h2 id="travel-offers-heading">
+
+                            Discover Your
+
+                            <em>Next Adventure.</em>
+
+                        </h2>
+
+                        <p>
+                            Ask about the latest holiday offers,
+                            upcoming group departures and
+                            personalized travel recommendations
+                            across India.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WhatsApp Offers Button -->
+
+                <div class="travel-offers-actions">
+
+                    <a href="contact.html"
+                        class="travel-offers-btn"
+                        id="travel-offers-btn">
+
+                        <i class="fa-brands fa-whatsapp"
+                            aria-hidden="true"></i>
+
+                        <span id="travel-offers-label">
+
+                            Contact Our Travel Team
+
+                        </span>
+
+                        <i class="fa-solid fa-arrow-right"
+                            aria-hidden="true"></i>
+
+                    </a>
+
+                    <div class="travel-offers-note">
+
+                        <i class="fa-solid fa-shield-halved"
+                            aria-hidden="true"></i>
+
+                        <span id="travel-offers-note">
+
+                            No subscription required
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+
+            <!-- Footer About -->
+
+            <div class="footer-about">
+
+                <a href="index.html"
+                    class="logo footer-logo">
+
+                    <div class="logo-icon">
+
+                        <i class="fa-solid fa-compass"></i>
+
+                    </div>
+
+                    <div class="logo-text">
+
+                        <h2>Trav<span>Life.</span></h2>
+
+                        <small>EXPLORE INCREDIBLE INDIA</small>
+
+                    </div>
+
+                </a>
+
+                <p>
+                    Discover the beauty of India with
+                    thoughtfully planned journeys,
+                    unique experiences and unforgettable
+                    adventures.
+                </p>
+
+                <div class="social-links"
+                    id="footer-social-links">
+
+                    <!-- Social links loaded from config.js -->
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <a href="packages.html">Tour Packages</a>
+
+                <a href="gallery.html">Gallery</a>
+
+                <a href="contact.html">Contact Us</a>
+
+                <a href="wishlist.html">My Wishlist</a>
+
+            </div>
+
+
+            <!-- Popular Destinations -->
+
+            <div class="footer-links">
+
+                <h3>Popular Destinations</h3>
+
+                <a href="packages.html?destination=kashmir">
+
+                    Kashmir
+
+                </a>
+
+                <a href="packages.html?destination=himachal">
+
+                    Himachal Pradesh
+
+                </a>
+
+                <a href="packages.html?destination=ladakh">
+
+                    Leh Ladakh
+
+                </a>
+
+                <a href="packages.html?destination=rajasthan">
+
+                    Rajasthan
+
+                </a>
+
+                <a href="packages.html?destination=goa">
+
+                    Goa
+
+                </a>
+
+                <a href="packages.html?destination=kerala">
+
+                    Kerala
+
+                </a>
+
+            </div>
+
+
+            <!-- Contact Information -->
+
+            <div class="footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span class="company-address">
+
+                        India
+
+                    </span>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="contact.html"
+                        class="company-phone">
+
+                        Contact Our Team
+
+                    </a>
+
+                </div>
+
+                <div class="contact-item">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="contact.html"
+                        class="company-email">
+
+                        Send an Enquiry
+
+                    </a>
+
+                </div>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary footer-btn">
+
+                    Plan Your Trip
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Automatic Policy Links from script.js -->
+
+
+        <!-- Footer Bottom -->
+
+        <div class="footer-bottom">
+
+            <div class="container footer-bottom-content">
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+
+                    TravLife. All Rights Reserved.
+
+                </p>
+
+                <p>
+
+                    Designed &amp; Developed by
+
+                    <a href="https://github.com/NeerajMakhija32"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Neeraj Makhija
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= FLOATING WHATSAPP ================= -->
+
+    <a href="contact.html"
+        class="floating-whatsapp"
+        id="whatsapp-btn"
+        aria-label="Contact TravLife on WhatsApp"
+        hidden>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button type="button"
+        class="back-to-top"
+        id="back-to-top"
+        aria-label="Back to top"
+        hidden>
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+    <!-- ================= TOAST NOTIFICATION ================= -->
+
+    <div class="toast-container"
+        id="toast-container"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <!-- AOS Animation -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Swiper JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+    <!-- Homepage Features -->
+
+    <script type="module">
+
+        import {
+            config,
+            getWhatsAppLink
+        } from "./js/config.js";
+
+
+        // ================= TRAVEL OFFERS =================
+
+        function initTravelOffers() {
+
+            const button = document.getElementById(
+                "travel-offers-btn"
+            );
+
+            const label = document.getElementById(
+                "travel-offers-label"
+            );
+
+            const note = document.getElementById(
+                "travel-offers-note"
+            );
+
+            if (!button || !label || !note) {
+
+                return;
+
+            }
+
+
+            // WhatsApp Message
+
+            const message = [
+
+                `Hello ${config.company.name}!`,
+
+                "",
+
+                "*HOLIDAY OFFERS ENQUIRY*",
+
+                "",
+
+                "I am interested in exploring travel packages across India.",
+
+                "",
+
+                "Please share information about:",
+
+                "",
+
+                "• Latest holiday offers",
+
+                "• Upcoming group departures",
+
+                "• Family holiday packages",
+
+                "• Customized travel options",
+
+                "• Available destinations and prices",
+
+                "",
+
+                "Thank you!"
+
+            ].join("\n");
+
+
+            // Check WhatsApp Availability
+
+            const link = getWhatsAppLink(message);
+
+            if (
+                config.features.whatsappBooking &&
+                !config.website.demoMode &&
+                link
+            ) {
+
+                button.href = link;
+
+                button.target = "_blank";
+
+                button.rel = "noopener noreferrer";
+
+                label.textContent =
+                    "Explore Offers on WhatsApp";
+
+                note.textContent =
+                    "Review your message before sending";
+
+            } else {
+
+                // Fallback to Contact Page
+
+                button.href = "contact.html";
+
+                button.removeAttribute("target");
+
+                button.removeAttribute("rel");
+
+                label.textContent =
+                    "Contact Our Travel Team";
+
+                note.textContent =
+                    "Get personalized travel assistance";
+
+            }
+
+        }
+
+
+        // ================= TESTIMONIAL VISIBILITY =================
+
+        function initTestimonialVisibility() {
+
+            const section = document.getElementById(
+                "home-testimonials"
+            );
+
+            if (!section) return;
+
+            const enabled =
+                config.features.testimonials === true;
+
+            section.hidden = !enabled;
+
+            if (!enabled) {
+
+                section.style.display = "none";
+
+            } else {
+
+                section.style.removeProperty("display");
+
+            }
+
+        }
+
+
+        // Initialize Homepage Features
+
+        initTravelOffers();
+
+        initTestimonialVisibility();
+
+    </script>
+
+
+    <!-- Main JavaScript Module -->
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+
+</html>
+
+
+

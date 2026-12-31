@@ -1,0 +1,957 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore India's beautiful destinations with TravLife. Discover mountains, beaches, heritage cities and more.">
+
+    <meta name="theme-color" content="#183d32">
+
+    <title>Explore Destinations | TravLife</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS Animation -->
+
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="top-bar">
+
+        <div class="container top-bar-content">
+
+            <div class="top-bar-left">
+
+                <a class="company-phone">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <span>Contact Us</span>
+
+                </a>
+
+                <a class="company-email">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <span>Email Us</span>
+
+                </a>
+
+            </div>
+
+            <div class="top-bar-right">
+
+                <span>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Explore Incredible India
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header id="header" class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-regular fa-compass"></i>
+
+                </div>
+
+                <div class="logo-text">
+
+                    <h2>TravLife<span>.</span></h2>
+
+                    <small>JOURNEYS WORTH LIVING</small>
+
+                </div>
+
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+
+                <li>
+                    <a href="index.html"
+                        class="nav-link">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html"
+                        class="nav-link">About</a>
+                </li>
+
+                <li>
+                    <a href="destinations.html"
+                        class="nav-link active"
+                        aria-current="page">Destinations</a>
+                </li>
+
+                <li>
+                    <a href="packages.html"
+                        class="nav-link">Packages</a>
+                </li>
+
+                <li>
+                    <a href="gallery.html"
+                        class="nav-link">Gallery</a>
+                </li>
+
+                <li>
+                    <a href="contact.html"
+                        class="nav-link">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <a href="wishlist.html"
+                    class="wishlist-btn"
+                    aria-label="View wishlist">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <span id="wishlist-count">0</span>
+
+                </a>
+
+                <a href="custom-trip.html"
+                    class="btn btn-primary nav-book-btn">
+
+                    Plan Your Trip
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-controls="nav-menu"
+                    aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= PAGE BANNER ================= -->
+
+        <section class="page-hero"
+            style="
+                background:
+                linear-gradient(
+                    rgba(15, 35, 27, 0.55),
+                    rgba(15, 35, 27, 0.80)
+                ),
+                url('images/ladakh.jpg')
+                center / cover no-repeat;
+            ">
+
+            <div class="container" data-aos="fade-up">
+
+                <span class="section-tag"
+                    style="color: #e4c69a;">
+
+                    DISCOVER THE BEAUTY OF INDIA
+
+                </span>
+
+                <h1>Explore Destinations</h1>
+
+                <p>
+
+                    From majestic mountains to peaceful beaches,
+                    discover the extraordinary places
+                    that make India unforgettable.
+
+                </p>
+
+                <div class="breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <span>Destinations</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DESTINATIONS ================= -->
+
+        <section class="section destinations-section"
+            id="destinations">
+
+            <div class="container">
+
+                <div class="section-heading"
+                    data-aos="fade-up">
+
+                    <div>
+
+                        <span class="section-tag">
+
+                            FIND YOUR NEXT ESCAPE
+
+                        </span>
+
+                        <h2>Where Would You Love To Go?</h2>
+
+                        <p>
+
+                            Explore our collection of beautiful
+                            Indian travel destinations and
+                            discover your next adventure.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Destination Search -->
+
+                <div class="destination-search-box"
+                    data-aos="fade-up"
+                    style="
+                        max-width: 600px;
+                        margin: 0 auto 40px;
+                    ">
+
+                    <div class="form-group">
+
+                        <label for="destination-search">
+
+                            Search Destinations
+
+                        </label>
+
+                        <div class="input-wrapper">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            <input
+                                type="search"
+                                id="destination-search"
+                                placeholder="Try Kashmir, Goa, Rajasthan..."
+                                autocomplete="off"
+                                aria-controls="all-destinations">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Dynamic Destination Cards -->
+
+                <div class="destination-grid"
+                    id="all-destinations"
+                    aria-live="polite">
+
+                    <!--
+                        Destination cards are generated
+                        automatically using packages.js
+                    -->
+
+                </div>
+
+                <noscript>
+
+                    <p>
+
+                        Please enable JavaScript
+                        to explore our destinations.
+
+                    </p>
+
+                </noscript>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRAVEL EXPERIENCES ================= -->
+
+        <section class="section categories-section">
+
+            <div class="container">
+
+                <div class="section-heading centered"
+                    data-aos="fade-up">
+
+                    <div>
+
+                        <span class="section-tag">
+
+                            TRAVEL YOUR WAY
+
+                        </span>
+
+                        <h2>Find Your Kind Of Adventure</h2>
+
+                        <p>
+
+                            Every journey is different.
+                            Choose the experience that
+                            feels right for you.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="packages.html?category=adventure"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-mountain-sun"></i>
+
+                        </div>
+
+                        <h3>Mountain Adventures</h3>
+
+                        <p>
+
+                            Discover Himalayan landscapes,
+                            scenic valleys and exciting
+                            outdoor experiences.
+
+                        </p>
+
+                    </a>
+
+                    <a href="packages.html?destination=goa"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-umbrella-beach"></i>
+
+                        </div>
+
+                        <h3>Beach Escapes</h3>
+
+                        <p>
+
+                            Relax beside beautiful beaches
+                            and enjoy peaceful coastal holidays.
+
+                        </p>
+
+                    </a>
+
+                    <a href="packages.html?destination=rajasthan"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-landmark"></i>
+
+                        </div>
+
+                        <h3>Heritage &amp; Culture</h3>
+
+                        <p>
+
+                            Explore royal palaces,
+                            historic forts and India's
+                            rich cultural heritage.
+
+                        </p>
+
+                    </a>
+
+                    <a href="packages.html?category=spiritual"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-om"></i>
+
+                        </div>
+
+                        <h3>Spiritual Journeys</h3>
+
+                        <p>
+
+                            Discover sacred destinations,
+                            ancient temples and
+                            peaceful experiences.
+
+                        </p>
+
+                    </a>
+
+                    <a href="packages.html?category=honeymoon"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-heart"></i>
+
+                        </div>
+
+                        <h3>Romantic Getaways</h3>
+
+                        <p>
+
+                            Celebrate your special moments
+                            in beautiful and romantic
+                            destinations.
+
+                        </p>
+
+                    </a>
+
+                    <a href="packages.html?category=family"
+                        class="category-card"
+                        data-aos="fade-up">
+
+                        <div class="category-icon">
+
+                            <i class="fa-solid fa-people-roof"></i>
+
+                        </div>
+
+                        <h3>Family Vacations</h3>
+
+                        <p>
+
+                            Spend quality time together
+                            and create memories that
+                            last a lifetime.
+
+                        </p>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= TRAVEL INSPIRATION ================= -->
+
+        <section class="section about-section">
+
+            <div class="container about-grid">
+
+                <div class="about-images"
+                    data-aos="fade-right">
+
+                    <img
+                        src="images/meghalaya.jpg"
+                        class="about-main-image"
+                        alt="Natural landscapes of Meghalaya"
+                        loading="lazy">
+
+                    <img
+                        src="images/kerala.jpg"
+                        class="about-small-image"
+                        alt="Beautiful Kerala backwaters"
+                        loading="lazy">
+
+                    <div class="about-image-badge">
+
+                        <i class="fa-solid fa-earth-asia"></i>
+
+                        <h3>One India</h3>
+
+                        <p>Endless Discoveries</p>
+
+                    </div>
+
+                </div>
+
+                <div class="about-content"
+                    data-aos="fade-left">
+
+                    <span class="section-tag">
+
+                        BEYOND THE ORDINARY
+
+                    </span>
+
+                    <h2>
+
+                        Discover A Different
+                        <span>Side Of India.</span>
+
+                    </h2>
+
+                    <p>
+
+                        India is a land of extraordinary
+                        contrasts. Snow-covered mountains,
+                        golden deserts, tropical beaches
+                        and lush green forests offer
+                        something for every traveller.
+
+                    </p>
+
+                    <p>
+
+                        Whether you are planning a short
+                        weekend escape or a long family
+                        vacation, discover destinations
+                        that match your travel style.
+
+                    </p>
+
+                    <div class="benefits-list">
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-map"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Diverse Destinations</h3>
+
+                                <p>
+
+                                    Explore India's natural
+                                    and cultural beauty.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-suitcase"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Multiple Travel Options</h3>
+
+                                <p>
+
+                                    Compare different packages
+                                    for your favourite destination.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="benefit-item">
+
+                            <div class="benefit-icon">
+
+                                <i class="fa-solid fa-route"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h3>Personalized Itineraries</h3>
+
+                                <p>
+
+                                    Request a custom journey
+                                    based on your preferences.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <a href="packages.html"
+                        class="btn btn-primary">
+
+                        Discover Tour Packages
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CUSTOM TRIP CTA ================= -->
+
+        <section class="custom-trip-section">
+
+            <div class="custom-trip-overlay"></div>
+
+            <div class="container">
+
+                <div class="custom-trip-content"
+                    data-aos="fade-up">
+
+                    <span class="section-tag">
+
+                        YOUR DESTINATION. YOUR JOURNEY.
+
+                    </span>
+
+                    <h2>
+
+                        Can't Find Your
+                        <br>
+                        Dream Destination?
+
+                    </h2>
+
+                    <p>
+
+                        Tell us where you want to travel
+                        within India and share your preferences.
+                        Request a personalized travel plan
+                        designed around you.
+
+                    </p>
+
+                    <a href="custom-trip.html"
+                        class="btn btn-primary">
+
+                        Create My Custom Trip
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-about">
+
+                    <a href="index.html"
+                        class="logo footer-logo">
+
+                        <div class="logo-icon">
+
+                            <i class="fa-regular fa-compass"></i>
+
+                        </div>
+
+                        <div class="logo-text">
+
+                            <h2>TravLife<span>.</span></h2>
+
+                            <small>JOURNEYS WORTH LIVING</small>
+
+                        </div>
+
+                    </a>
+
+                    <p>
+
+                        Discover the beauty of India
+                        through thoughtfully planned
+                        travel experiences.
+
+                    </p>
+
+                    <div class="social-links"
+                        id="footer-social-links">
+
+                    </div>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">About Us</a>
+                        </li>
+
+                        <li>
+                            <a href="destinations.html">Destinations</a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html">Tour Packages</a>
+                        </li>
+
+                        <li>
+                            <a href="gallery.html">Gallery</a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">Contact Us</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Popular Destinations</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="packages.html?destination=kashmir">
+                                Kashmir
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?destination=himachal">
+                                Himachal Pradesh
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?destination=ladakh">
+                                Leh Ladakh
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?destination=rajasthan">
+                                Rajasthan
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?destination=goa">
+                                Goa
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="packages.html?destination=kerala">
+                                Kerala
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-contact">
+
+                    <h3>Get In Touch</h3>
+
+                    <div class="contact-item">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span class="company-address">
+                            India
+                        </span>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <a class="company-phone">
+                            Contact Us
+                        </a>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <a class="company-email">
+                            Email Us
+                        </a>
+
+                    </div>
+
+                    <a href="custom-trip.html"
+                        class="btn btn-primary footer-btn">
+
+                        Plan Your Trip
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <div class="footer-bottom-content">
+
+                    <p>
+
+                        &copy;
+                        <span id="current-year">2026</span>
+                        TravLife. All Rights Reserved.
+
+                    </p>
+
+                    <p>
+
+                        Designed &amp; Developed by
+
+                        <a href="https://github.com/NeerajMakhija32"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Neeraj Makhija
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= FLOATING BUTTONS ================= -->
+
+    <a id="whatsapp-btn"
+        class="floating-whatsapp"
+        aria-label="Contact on WhatsApp"
+        hidden>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <button type="button"
+        id="back-to-top"
+        class="back-to-top"
+        aria-label="Back to top"
+        hidden>
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <div id="toast-container"
+        class="toast-container"
+        aria-live="polite">
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script type="module" src="js/script.js"></script>
+
+</body>
+
+</html>
